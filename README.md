@@ -46,7 +46,7 @@ Use fictional data and a dedicated backend. See [CI and local checks](docs/CI.md
 
 ## Release status
 
-Version 0.1.0 is a source release candidate. Local installation, backup restoration and mobile-width checks are recorded in [local acceptance](docs/LOCAL-ACCEPTANCE.md). An independent first-time-user walkthrough, physical-phone checks and target-server network acceptance remain open. No universal accessibility certification or production-scale performance claim is made.
+Version 0.1.1 is a source prerelease. Local installation, backup restoration and mobile-width checks are recorded in [local acceptance](docs/LOCAL-ACCEPTANCE.md). An independent first-time-user walkthrough, physical-phone checks and target-server network acceptance remain open. No universal accessibility certification or production-scale performance claim is made.
 
 Prepare an archive locally with `npm run release:prepare -- /absolute/path/to/new-release-directory`. It includes a per-file manifest and a separate SHA-256 checksum. See the [release checklist](docs/RELEASE-CHECKLIST.md), [release notes](docs/RELEASE-NOTES.md) and [changelog](CHANGELOG.md). Checksum verification detects corruption; download only from a maintainer you trust.
 

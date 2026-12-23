@@ -9,8 +9,20 @@ backups/
 *.log
 .community-maintenance.json
 
-# Local development instructions and private acceptance journal
-/AGENTS.md
+# Root Markdown files are limited to public documentation.
+/*.md
+!/README.md
+!/README.uk.md
+!/README.pl.md
+!/CONTRIBUTING.md
+!/SECURITY.md
+!/SUPPORT.md
+!/CODE_OF_CONDUCT.md
+!/CHANGELOG.md
+!/FEATURES.md
+!/SPECIFICATION.md
+
+# Private acceptance journal
 /deploy/LOCAL-CHECKS.md
 
 # Generated distribution artifacts

@@ -2,12 +2,6 @@
   "source": "upstream-code-snapshot",
   "files": [
     {
-      "path": "AGENTS.md",
-      "sourceSha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
-      "copySha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
-      "adapted": false
-    },
-    {
       "path": "app/[lang]/[[...path]]/page.tsx",
       "sourceSha256": "1a3dce983bc20877bdeda8d34865cdfcf2afeb2bc32ef14600c9fbd077a42cdb",
       "copySha256": "e241fa2d4b437de8a4d0526540d10cf4e2674f0e554a2a8fb7317b03c95f33bb",

@@ -1,8 +1,12 @@
-# 0.1.0 source candidate
+# 0.1.1 source prerelease
 
 A self-hosted church website platform with a visual page builder, multilingual content, configurable design and private event registrations. Original project code is MIT licensed.
 
 Introductions: [English](../README.md), [Українська](../README.uk.md), [Polski](../README.pl.md). Short and extended descriptions for repository/release use: [PROJECT-DESCRIPTION.md](PROJECT-DESCRIPTION.md).
+
+## Changes since 0.1.0
+
+Public distribution metadata has been cleaned. Private root notes remain excluded through an explicit public-documentation allowlist, and archive verification validates the approved source roots. An additional regression check covers private notes and public documentation. Application behaviour, dependency versions and the 53 database migrations are unchanged.
 
 ## Included
 
@@ -16,12 +20,12 @@ The package contains source code, locked dependencies, documentation, licenses a
 
 ## Installation and compatibility
 
-Use [SELF-HOSTING.md](SELF-HOSTING.md) with a new dedicated backend. This is the first source candidate, not an automatic migration path for an unrelated existing database. Install/build on the target architecture. Keep a complete matched backup before subsequent updates; database rollback requires recovery, not just replacing code.
+Use [SELF-HOSTING.md](SELF-HOSTING.md) with a new dedicated backend. This prerelease is not an automatic migration path for an unrelated existing database. Install/build on the target architecture. Keep a complete matched backup before subsequent updates; database rollback requires recovery, not just replacing code.
 
 ## Verification and remaining work
 
-See [local acceptance](LOCAL-ACCEPTANCE.md), the [dependency advisory review](DEPENDENCY-AUDIT.md) and the [production Compose rehearsal](COMPOSE-REHEARSAL.md). The [independent Linux VM installation and systemd boot](LINUX-VM-ACCEPTANCE.md) and [local production Compose cold recovery](COMPOSE-RECOVERY.md) passed. Independent first-time-user installation, physical devices, target-host operations/cold recovery, public networking, live mail and production-scale load still need acceptance. This candidate is not a claim that those checks have passed.
+See [local acceptance](LOCAL-ACCEPTANCE.md), the [dependency advisory review](DEPENDENCY-AUDIT.md) and the [production Compose rehearsal](COMPOSE-REHEARSAL.md). The [independent Linux VM installation and systemd boot](LINUX-VM-ACCEPTANCE.md) and [local production Compose cold recovery](COMPOSE-RECOVERY.md) passed. Independent first-time-user installation, physical devices, target-host operations/cold recovery, public networking, live mail and production-scale load still need acceptance. This prerelease does not claim that those checks have passed.
 
 ## Publication checklist
 
-For an authorised publication, choose the actual repository owner/name, verify licenses and archive contents, review the [release checklist](RELEASE-CHECKLIST.md) and upload the exact verified archive and checksum. Once the public repository exists, enable and verify private vulnerability reporting before announcing it. No repository URL or support email is invented in this candidate. This document and packaging commands do not publish or deploy anything.
+The source repository is [community-website-platform](https://github.com/korzhovroman/community-website-platform). A release provides the prepared source archive and its adjacent SHA-256 file. Private vulnerability reporting is enabled on the upstream repository. Publication does not deploy a site. See the [release checklist](RELEASE-CHECKLIST.md) for remaining installation/operator acceptance.

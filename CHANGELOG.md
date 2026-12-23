@@ -1,6 +1,13 @@
 # Changelog
 
-## 0.1.0 — Unreleased source candidate
+## 0.1.1 — Source prerelease
+
+- Cleaned public distribution metadata and provenance records.
+- Private root notes remain excluded through an explicit public-documentation allowlist.
+- Archive validation now checks approved source roots; an additional regression check covers private notes and public documents.
+- Runtime behaviour, dependency versions and database migrations are unchanged from 0.1.0.
+
+## 0.1.0 — Initial source prerelease
 
 - Independent self-hosted installation with a protected first-administrator setup, email login and selectable website/administration languages and timezone.
 - Browser-based community profile, pages, reusable presets and unified site design with drafts, preview, publication and design history.
@@ -16,4 +23,4 @@
 
 - Compatible dependency security updates; see the [advisory review](docs/DEPENDENCY-AUDIT.md).
 
-This is an unreleased candidate. See [local verification and limits](docs/LOCAL-ACCEPTANCE.md) and [remaining acceptance](docs/RELEASE-CHECKLIST.md) before public operation.
+These are source prereleases. See [local verification and limits](docs/LOCAL-ACCEPTANCE.md) and [remaining acceptance](docs/RELEASE-CHECKLIST.md) before public operation.

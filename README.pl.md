@@ -46,7 +46,7 @@ Używaj fikcyjnych danych i osobnego zaplecza. Zasady współpracy, zgłaszania 
 
 ## Stan wydania i licencja
 
-Wersja 0.1.0 jest kandydatem do wydania źródłowego. [Weryfikacja lokalna](docs/LOCAL-ACCEPTANCE.md) objęła instalację, odtworzenie kopii i szerokości ekranu telefonu. Pozostają niezależna próba instalacji przez nowego użytkownika, testy na fizycznych telefonach i sprawdzenie sieci docelowego serwera. Nie deklarujemy pełnej certyfikacji dostępności ani wydajności pod obciążeniem produkcyjnym.
+Wersja 0.1.1 jest wstępnym wydaniem źródłowym. [Weryfikacja lokalna](docs/LOCAL-ACCEPTANCE.md) objęła instalację, odtworzenie kopii i szerokości ekranu telefonu. Pozostają niezależna próba instalacji przez nowego użytkownika, testy na fizycznych telefonach i sprawdzenie sieci docelowego serwera. Nie deklarujemy pełnej certyfikacji dostępności ani wydajności pod obciążeniem produkcyjnym.
 
 Polecenie `npm run release:prepare -- /absolute/path/to/new-release-directory` przygotowuje lokalny pakiet z manifestem plików i sumą SHA-256. Zobacz [listę kontrolną](docs/RELEASE-CHECKLIST.md), [informacje o wydaniu](docs/RELEASE-NOTES.md) i [historię zmian](CHANGELOG.md).
 

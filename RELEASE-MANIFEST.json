@@ -1,6 +1,6 @@
 {
-  "name": "community-website-platform-0.1.0",
-  "version": "0.1.0",
+  "name": "community-website-platform-0.1.1",
+  "version": "0.1.1",
   "files": [
     {
       "path": ".env.example",
@@ -34,13 +34,13 @@
     },
     {
       "path": ".gitignore",
-      "size": 274,
-      "sha256": "9634f850cfd711edbaa8a812eb920f589bf3a98c96e07847564f75dc3699710b"
+      "size": 450,
+      "sha256": "8ec82b31d8ee11f5eef613415510099a818b0c5d7a6b1f8fae38148f14937505"
     },
     {
       "path": "CHANGELOG.md",
-      "size": 1707,
-      "sha256": "1e067fdfceee93330f996272498a5688b28904ff3543a5ddae00cf90d7cd54b2"
+      "size": 2107,
+      "sha256": "ca2dae02affc076ad0f999bafadc25b8d09753af435200793a49f5f94b0d2c2c"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -64,28 +64,28 @@
     },
     {
       "path": "README.md",
-      "size": 4993,
-      "sha256": "f0e3546900ba941ece6ebca42a35310675eec6ab1da6247cf00cab634a896098"
+      "size": 4986,
+      "sha256": "3c87d8723b2a4567d1a58847021a9701cc55ae0a032371d4a806f6d1830644b9"
     },
     {
       "path": "README.pl.md",
-      "size": 5150,
-      "sha256": "de5581364a271c36353b9f56b2adca60e821f1708b775f946707a934e19df194"
+      "size": 5146,
+      "sha256": "e3370cc86d0e88d82b7f0edbe9cec340f3fe1dac8a0a711f73bd99ae3988af8c"
     },
     {
       "path": "README.uk.md",
-      "size": 8616,
-      "sha256": "8df5dc7909bae2e5b4cd83be699a61c570f7265791beba72c9f241652c6427b4"
+      "size": 8615,
+      "sha256": "9daafe6f3e83ac46be9a00a162d5edc381eb43d51478d7b8e1bd3821fbb66674"
     },
     {
       "path": "SECURITY.md",
-      "size": 1886,
-      "sha256": "d41338c6c811124b659721378512910032cb6a82174bff1b8548b6eff39dad55"
+      "size": 1818,
+      "sha256": "2f6f6b0192d56f2dd90250f40d82f4b10a8b6a299c0670f0679c958ff72854e4"
     },
     {
       "path": "SPECIFICATION.md",
-      "size": 29146,
-      "sha256": "0a93bfd38539816de1139ca9e8111c6379ac34246e6c9cb308630ddc39c6c8b3"
+      "size": 29147,
+      "sha256": "e896a59abd7d5dd020d8d5643a144d0b77243431c2e3ab1279f3b2a7a10e8b8b"
     },
     {
       "path": "SUPPORT.md",
@@ -94,8 +94,8 @@
     },
     {
       "path": "UPSTREAM-MANIFEST.json",
-      "size": 84311,
-      "sha256": "1c638862efea3cd87cd7424648c5d466ee8939aa7045fa0ebabb4695752f2734"
+      "size": 84070,
+      "sha256": "1c0671e9508ebb1308a1a3ce8fac3d042df80072c28117e6aee98709a05a217f"
     },
     {
       "path": "app/[lang]/[[...path]]/page.tsx",
@@ -2174,8 +2174,8 @@
     },
     {
       "path": "deploy/distribution.test.mjs",
-      "size": 1779,
-      "sha256": "1784abc829934ef4f5c0a2463317d0aab2f559962388a2dde6a45e4012ae2270"
+      "size": 2412,
+      "sha256": "fb73b386c8ca7c49fc3ba6eec5e0b8a6c6fbfbe347071f8876bc12a86d3233cb"
     },
     {
       "path": "deploy/editorial-localization.test.mjs",
@@ -2514,8 +2514,8 @@
     },
     {
       "path": "deploy/verify-release.py",
-      "size": 5144,
-      "sha256": "a02d8ebf513aa499e4d01df999a3f2bfb1c551184b3d8a8c42468c52c83c81c4"
+      "size": 6039,
+      "sha256": "7a0028d462a61f01b81a4260284b07ee324d27acaca8b09378725bf2207b3f03"
     },
     {
       "path": "docs/BACKUP-RESTORE.md",
@@ -2529,8 +2529,8 @@
     },
     {
       "path": "docs/COMPOSE-RECOVERY.md",
-      "size": 8873,
-      "sha256": "da64404b78f4b16e47852fc905388335ec44a0b401ad4c5548ec3bde66fe74c1"
+      "size": 8892,
+      "sha256": "bbc2ee17de5f4eb0e210edf5478ad401a58a0d13f9a14bffdd879e246e616ae4"
     },
     {
       "path": "docs/COMPOSE-REHEARSAL.md",
@@ -2544,13 +2544,13 @@
     },
     {
       "path": "docs/GUIDE-WALKTHROUGH.md",
-      "size": 9476,
-      "sha256": "161dcc8f84f99e46eff23222d63931b341a9293d772b008450033734b443f9fe"
+      "size": 9498,
+      "sha256": "c3b97fa9f997de635b6454b393a77b021633ff1d65940ce096fb28810f91a62e"
     },
     {
       "path": "docs/LINUX-VM-ACCEPTANCE.md",
-      "size": 7321,
-      "sha256": "571d1357170766815b2897b5f2e29fe5b1904f7ecd8f619f529f5beea50e92ae"
+      "size": 7340,
+      "sha256": "d761efdcbfcceb0cb1eaa04b26ff776126c0012d25c35ef42e4325a99e39343e"
     },
     {
       "path": "docs/LOCAL-ACCEPTANCE.md",
@@ -2569,8 +2569,8 @@
     },
     {
       "path": "docs/RELEASE-NOTES.md",
-      "size": 2670,
-      "sha256": "aaa4a9bc5a14770e42c8eb05e645357d93d7fc988d3d9739d05541ddd575878b"
+      "size": 2981,
+      "sha256": "3e6b59ff98c93570837884a943a4703e27ca1a8ed2688f4ef693c30202e3a7d6"
     },
     {
       "path": "docs/SELF-HOSTING-RU.md",
@@ -2580,7 +2580,7 @@
     {
       "path": "docs/SELF-HOSTING.md",
       "size": 17059,
-      "sha256": "ab9da0b3e8b159cbc38d26b03cd9e4da74841c3c36de21863ac9603a8da19fc8"
+      "sha256": "22fafa3cd2c7b2d5ece3d47f6355aeef6ab1bb7523828cf9ef198d01246e455b"
     },
     {
       "path": "eslint.config.mjs",
@@ -2615,12 +2615,12 @@
     {
       "path": "package-lock.json",
       "size": 386037,
-      "sha256": "0ee777b9911a3356500f92dec64a4a0ef8935dd70bd8dc6c6cf7d690326d1b33"
+      "sha256": "2a9bac122855496f5e5c0887dc9bbe1976c837f8ae31007b3a0717888e76003f"
     },
     {
       "path": "package.json",
       "size": 2692,
-      "sha256": "b687216c404aa6b19f57bf53cd1d12d29d18557369f11d777158798706eac9db"
+      "sha256": "9245a5c8e9e742dfc83efa250a45970de834949f8eb77970f652d46a0a9725b1"
     },
     {
       "path": "postcss.config.mjs",

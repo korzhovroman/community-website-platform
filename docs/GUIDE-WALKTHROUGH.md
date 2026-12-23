@@ -2,7 +2,7 @@
 
 ## Scope — 2026-12-23 UTC
 
-The public installation guide was followed on a dedicated local Ubuntu 24.04.5 LTS ARM64 VM. Docker/Compose and Node.js 22 were already installed; operating-system provisioning was not repeated. The application directory, private configuration, database and Storage started absent/empty. The VM had its own Docker daemon and no host home/socket/SSH-agent sharing. Only fictional accounts/content and local Mailpit without a relay were used.
+The public installation guide was followed on a dedicated local Ubuntu 24.04.5 LTS ARM64 VM. Docker/Compose and Node.js 22 were already installed; operating-system provisioning was not repeated. The application directory, private configuration, database and Storage started absent/empty. The VM had its own Docker daemon and no host home/socket sharing or forwarded SSH authentication. Only fictional accounts/content and local Mailpit without a relay were used.
 
 This was a maintainer's execution and documentation review, not an independent usability test by a person unfamiliar with the code. A real newcomer walkthrough, physical devices, public networking and live-provider mail remain separate acceptance items.
 

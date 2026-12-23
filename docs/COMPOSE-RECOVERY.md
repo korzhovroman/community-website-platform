@@ -2,7 +2,7 @@
 
 ## Verified scope — 2026-12-23 UTC
 
-A complete offline copy and restore passed inside a separate Ubuntu 24.04.5 LTS ARM64 VM with its own Docker Engine 29.10.2 and Compose 5.8.1. The source installation contained only a fictional owner/content/registration and local Mailpit. No host home, host Docker socket or SSH agent was shared. Automatic host forwarding was disabled; application, API and mail ingress were restricted to guest loopback. Existing demonstrations were separate from this Docker daemon.
+A complete offline copy and restore passed inside a separate Ubuntu 24.04.5 LTS ARM64 VM with its own Docker Engine 29.10.2 and Compose 5.8.1. The source installation contained only a fictional owner/content/registration and local Mailpit. No host home, host Docker socket or forwarded SSH authentication was shared. Automatic host forwarding was disabled; application, API and mail ingress were restricted to guest loopback. Existing demonstrations were separate from this Docker daemon.
 
 The seven-service backend used the pinned [official production Supabase Docker configuration](https://github.com/supabase/supabase/tree/9a003b4ac08434d9b2cdce9d024ebf3785f653ca/docker), with the exact service versions in [COMPOSE-REHEARSAL.md](COMPOSE-REHEARSAL.md). This was not a CLI development stack. Optional Studio, Realtime, Functions and pooler were not included. It used new private keys, disabled public signup, an internal data network, local-only mail, three named persistent volumes and twelve configuration-file bind mounts.
 

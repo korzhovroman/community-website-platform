@@ -12,6 +12,47 @@ import sys
 import tarfile
 
 
+PUBLIC_ROOT_FILES = {
+    '.env.example',
+    '.gitignore',
+    'CHANGELOG.md',
+    'CODE_OF_CONDUCT.md',
+    'CONTRIBUTING.md',
+    'FEATURES.md',
+    'LICENSE',
+    'README.md',
+    'README.pl.md',
+    'README.uk.md',
+    'RELEASE-MANIFEST.json',
+    'SECURITY.md',
+    'SPECIFICATION.md',
+    'SUPPORT.md',
+    'UPSTREAM-MANIFEST.json',
+    'components.json',
+    'eslint.config.mjs',
+    'instrumentation.ts',
+    'next-env.d.ts',
+    'next.config.ts',
+    'package-lock.json',
+    'package.json',
+    'postcss.config.mjs',
+    'proxy.ts',
+    'tsconfig.json',
+}
+PUBLIC_DIRECTORIES = {
+    '.github',
+    'app',
+    'components',
+    'deploy',
+    'docs',
+    'hooks',
+    'lib',
+    'public',
+    'supabase',
+    'vendor',
+}
+
+
 def verify(destination, root):
     package = json.loads((root / 'package.json').read_text())
     base = 'community-website-platform-' + package['version']
@@ -39,8 +80,10 @@ def verify(destination, root):
                 }, 'Runtime directory in archive'
                 assert not any(part.startswith('.env') and part != '.env.example'
                                for part in PurePosixPath(relative).parts), 'Private environment in archive'
-                assert relative not in {'AGENTS.md', 'deploy/LOCAL-CHECKS.md',
-                                        '.community-server.json', '.community-maintenance.json'}, 'Private file in archive'
+                assert (relative in PUBLIC_ROOT_FILES or
+                        '/' in relative and relative.split('/', 1)[0] in PUBLIC_DIRECTORIES), 'Unexpected source root'
+                assert relative not in {'deploy/LOCAL-CHECKS.md', '.community-server.json',
+                                        '.community-maintenance.json'}, 'Private file in archive'
                 assert not re.search(r'\.(?:log|pem|key|p12|pfx|dump|sqlite|db|csv|jsonl|ndjson|bak|backup)$', relative), 'Private artifact in archive'
                 data = source.extractfile(member).read()
                 assert not re.search(rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|sb_secret_[a-zA-Z0-9_-]{20,}|SUPABASE_SERVICE_ROLE_KEY\s*=\s*["\x27]?eyJ', data), 'Possible secret in archive'

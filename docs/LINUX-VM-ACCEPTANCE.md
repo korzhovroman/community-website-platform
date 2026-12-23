@@ -2,7 +2,7 @@
 
 ## Verified scope — 2026-12-23 UTC
 
-A new Ubuntu 24.04.5 LTS ARM64 virtual machine completed the platform installation and operation checks using only fictional content/accounts and local Mailpit. The VM had its own initially empty Docker daemon, whose identity differed from the existing host daemon and remained unchanged across guest boots. No host home directory, SSH agent or host Docker socket was shared. Application/API/mail ports were restricted to guest loopback and automatic host port forwarding was disabled.
+A new Ubuntu 24.04.5 LTS ARM64 virtual machine completed the platform installation and operation checks using only fictional content/accounts and local Mailpit. The VM had its own initially empty Docker daemon, whose identity differed from the existing host daemon and remained unchanged across guest boots. No host home directory, forwarded SSH authentication or host Docker socket was shared. Application/API/mail ports were restricted to guest loopback and automatic host port forwarding was disabled.
 
 The local VM used Lima 2.2.1 with Apple virtualization, 2 CPUs, 4 GiB RAM and a 60 GiB sparse disk on the host's internal SSD. Docker Engine 29.10.2 and Compose 5.8.1 were installed inside Ubuntu from Docker's official repository. This is a functional rehearsal, not a production capacity recommendation. Use [SELF-HOSTING.md](SELF-HOSTING.md) for a server installation; Lima is not an application prerequisite.
 
