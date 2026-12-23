@@ -1,0 +1,11 @@
+import type {InstallationLocale as Locale} from './installation-model';
+export const timeZoneMessages:Record<string,readonly [string,string,string,string]>={
+ 'Strefa czasowa':['Часовий пояс','Time zone','Zeitzone','Zona horaria'],
+ 'Strefa wydarzenia':['Часовий пояс події','Event time zone','Zeitzone der Veranstaltung','Zona horaria del evento'],
+ 'Nowe wydarzenia użyją tej strefy. Istniejące wydarzenia zachowają swoje daty, godziny i zapisy.':['Нові події використовуватимуть цей пояс. Наявні події збережуть дати, час і записи.','New events use this zone. Existing events keep their dates, times and registrations.','Neue Veranstaltungen verwenden diese Zone. Bestehende behalten Datum, Uhrzeit und Anmeldungen.','Los nuevos eventos usan esta zona. Los existentes conservan fechas, horas e inscripciones.'],
+ 'Strefa zostaje przypisana przy tworzeniu wydarzenia. Zmiana ustawień strony nie przesuwa jego terminów.':['Пояс закріплюється при створенні події. Зміна налаштувань сайту не переносить її дати.','The zone is pinned when the event is created. Changing site settings does not move its dates.','Die Zone wird beim Erstellen festgelegt. Website-Einstellungen verschieben bestehende Termine nicht.','La zona se fija al crear el evento. Cambiar los ajustes del sitio no desplaza sus fechas.'],
+ 'Nieprawidłowa strefa czasowa.':['Неправильний часовий пояс.','Invalid time zone.','Ungültige Zeitzone.','Zona horaria no válida.'],
+ 'Ta godzina nie istnieje lub powtarza się przy zmianie czasu w wybranej strefie.':['Цей час не існує або повторюється при зміні часу у вибраному поясі.','This time is missing or repeated during a clock change in the selected zone.','Diese Uhrzeit fehlt oder wiederholt sich bei der Zeitumstellung in der gewählten Zone.','Esta hora no existe o se repite al cambiar la hora en la zona elegida.'],
+ 'Nie można zmienić strefy istniejącego wydarzenia.':['Не можна змінити пояс наявної події.','An existing event’s time zone cannot be changed.','Die Zeitzone einer bestehenden Veranstaltung kann nicht geändert werden.','No se puede cambiar la zona horaria de un evento existente.']
+};
+export function timeZoneText(source:string,locale:Locale){return locale==='PL'?source:timeZoneMessages[source]?.[({UA:0,EN:1,DE:2,ES:3}as const)[locale]]??source;}

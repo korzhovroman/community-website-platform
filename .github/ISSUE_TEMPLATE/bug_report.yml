@@ -1,0 +1,41 @@
+name: Bug report
+description: Report a reproducible problem using fictional data.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Do not attach secrets, environment files, backups or participant data. Report vulnerabilities through SECURITY.md. English, Ukrainian and Polish reports are welcome."
+  - type: input
+    id: version
+    attributes:
+      label: Release version
+      placeholder: "0.1.0 source candidate"
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Operating system, Node/Docker versions, browser, website/admin language and screen width if relevant. No private URLs.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Use fictional content and a dedicated test instance.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: observed
+    attributes:
+      label: Observed behaviour
+      description: Include a sanitised error or screenshot if useful. Remove personal data and credentials.
+    validations:
+      required: true

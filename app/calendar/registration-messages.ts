@@ -1,0 +1,11 @@
+export const registrationMessages:Record<string,readonly [string,string,string,string]>={
+ "Ustaw limit 1–200 miejsc albo wybierz brak limitu.":["Установіть ліміт 1–200 місць або виберіть режим без обмеження.","Set a limit of 1–200 places or choose no limit.","Wähle ein Limit von 1–200 Plätzen oder kein Limit.","Establece un límite de 1–200 plazas o elige sin límite."],
+ "Zamknij zapisy":["Закрити запис","Close registration","Anmeldung schließen","Cerrar inscripciones"],
+ "Liczba miejsc":["Кількість місць","Places","Plätze","Plazas"],
+ "Z limitem miejsc":["З обмеженням місць","Limited places","Mit Platzlimit","Con límite de plazas"],
+ "Bez limitu miejsc":["Без обмеження місць","No place limit","Ohne Platzlimit","Sin límite de plazas"],
+ "Sprawdź ustawienia zapisów.":["Перевірте налаштування запису.","Check registration settings.","Prüfe die Anmeldeeinstellungen.","Revisa la configuración de inscripción."],
+ "Limit nie może być niższy niż liczba aktywnych zapisów w którymkolwiek terminie.":["Ліміт не може бути меншим за кількість активних записів на будь-яку дату.","The limit cannot be lower than the active registrations for any date.","Das Limit darf die aktiven Anmeldungen eines Termins nicht unterschreiten.","El límite no puede ser menor que las inscripciones activas de ninguna fecha."],
+ "Daty i pola formularza pozostają ustalone. Zmiany zapisów i limitu obejmują całą serię. Istniejące zgłoszenia i zgody zostają zachowane.":["Дати та поля форми залишаються незмінними. Налаштування запису й ліміту діють для всієї серії. Наявні записи та згоди зберігаються.","Dates and form fields stay fixed. Registration and capacity changes apply to the entire series. Existing registrations and consent are preserved.","Termine und Formularfelder bleiben fest. Anmeldung und Platzlimit gelten für die gesamte Serie. Bestehende Anmeldungen und Einwilligungen bleiben erhalten.","Las fechas y los campos del formulario se mantienen. Los cambios de inscripción y aforo se aplican a toda la serie. Se conservan las inscripciones y los consentimientos existentes."],
+ "Wczytaj kolejnych uczestników":["Завантажити наступних учасників","Load more participants","Weitere Teilnehmer laden","Cargar más participantes"]
+};

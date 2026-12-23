@@ -1,0 +1,67 @@
+/* Support follows the site's paper, moss and serif editorial system. */
+.support-page { max-width:1280px; margin:auto; padding:42px 20px 64px; }
+.support-page-heading { max-width:720px; margin-bottom:32px; }
+.support-page-heading h1 { color:var(--ink); font-family:Georgia,"Times New Roman",serif; font-size:clamp(38px,5vw,66px); font-weight:400; line-height:1.06; letter-spacing:-.035em; margin-bottom:22px; }
+.support-page-heading>p:last-child { font-size:16px; line-height:1.7; text-wrap:pretty; }
+.support-card { min-width:0; border:1px solid var(--line); border-radius:12px; background:var(--paper); overflow:hidden; }
+.support-card figure { margin:0; }
+.support-card figure>img { width:100%; height:auto; aspect-ratio:3/2; display:block; object-fit:cover; outline:1px solid rgba(0,0,0,.08); outline-offset:-1px; }
+.support-card figcaption { padding:8px 16px; color:var(--muted); font-size:12px; }
+.support-card-content { padding:24px 20px; min-width:0; }
+.support-card .eyebrow { display:flex; align-items:center; gap:8px; letter-spacing:.12em; font-size:10px; }
+.support-card h2,.support-card h1 { margin:0 0 16px; font-family:Georgia,"Times New Roman",serif; font-size:30px; font-weight:400; line-height:1.15; color:var(--ink); overflow-wrap:anywhere; }
+.support-description { font-size:15px; line-height:1.7; text-wrap:pretty; overflow-wrap:anywhere; }
+.support-payment { margin:24px 0 0; padding-top:20px; border-top:1px solid var(--line); }
+.support-payment dt { font-size:12px; font-weight:650; color:var(--muted); margin-bottom:6px; }
+.support-payment dd { margin:0; line-height:1.6; font-size:14px; overflow-wrap:anywhere; }
+.support-recipient { margin-bottom:18px; }
+.support-recipient small { display:block; font-size:12px; color:var(--muted); }
+.support-copy-field { margin-bottom:12px; }
+.support-copy-field dd { display:flex; align-items:flex-start; gap:8px; justify-content:space-between; font-variant-numeric:tabular-nums; }
+.support-copy-field dd>span { user-select:text; min-width:0; }
+.support-copy-field button { flex-shrink:0; display:inline-flex; align-items:center; gap:6px; min-width:44px; min-height:44px; margin-top:-8px; padding:8px; border:1px solid var(--line); border-radius:6px; background:transparent; cursor:pointer; font-size:11px; transition:background-color .15s; }
+.support-copy-field button:hover { background:#e9eee7; }
+.support-copy-field small { display:block; color:var(--moss); font-size:12px; line-height:1.5; }
+.support-bank-name dd { font-size:12px; color:var(--muted); margin:-6px 0 14px; }
+.support-blik-help dd { font-size:12px; color:var(--muted); }
+.support-more { display:inline-flex; align-items:center; gap:10px; font-size:14px; font-weight:650; min-height:44px; margin-top:20px; border-bottom:1px solid var(--line); }
+.support-closed,.support-empty { padding:20px; background:#eeeae0; border-radius:8px; line-height:1.7; }
+.support-projects { margin-top:56px; }
+.support-projects>h2 { font-family:Georgia,"Times New Roman",serif; font-weight:400; font-size:32px; margin-bottom:22px; }
+.support-tabs { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
+.support-tabs a { display:flex; align-items:center; gap:10px; min-height:44px; padding:10px 16px; border:1px solid var(--line); border-radius:24px; background:transparent; font-size:13px; cursor:pointer; }
+.support-tabs a[aria-current="page"] { background:var(--ink); color:white; }
+.support-tabs a>span { opacity:.7; font-variant-numeric:tabular-nums; }
+.support-grid { display:grid; gap:24px; }
+.support-pagination { display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:16px; margin-top:28px; font-variant-numeric:tabular-nums; }
+.support-home { padding:32px 20px 56px; background:var(--cream); }
+.support-home>.support-card { max-width:1200px; margin:auto; }
+.support-card .article-body { font-size:16px; }
+.support-card .article-body img { max-width:100%; height:auto; }
+.support-card :focus-visible,.support-tabs :focus-visible { outline:2px solid var(--moss); outline-offset:4px; }
+.support-card button:disabled { cursor:wait; opacity:.6; }
+@media (min-width:760px) {
+  .support-page { padding:64px 40px 88px; }
+  .support-grid { grid-template-columns:repeat(2,minmax(0,1fr)); }
+  .support-card-prominent { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr); }
+  .support-card-prominent figure>img { height:100%; min-height:380px; aspect-ratio:auto; }
+  .support-card-prominent figure { display:flex; flex-direction:column; }
+  .support-card-prominent figure>img { flex:1; min-height:0; }
+  .support-card-prominent figcaption { flex-shrink:0; }
+  .support-card-prominent .support-card-content { padding:32px; }
+  .support-home { padding:48px 40px 72px; }
+}
+@media (min-width:1024px) {
+  .support-page-heading>p:last-child { font-size:18px; }
+  .support-description { font-size:18px; }
+  .support-card h2 { font-size:36px; }
+  .support-card h1 { font-size:44px; }
+  .support-payment dd,.support-more { font-size:16px; }
+  .support-payment dt,.support-recipient small,.support-card figcaption,.support-bank-name dd,.support-blik-help dd { font-size:14px; }
+  .support-card .article-body { font-size:21px; }
+  .support-card-content { padding:30px; }
+}
+@media (max-width:430px) {
+  .support-copy-field button>span { position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0,0,0,0); }
+  .support-page { padding-inline:16px; }
+}

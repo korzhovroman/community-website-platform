@@ -1,0 +1,10 @@
+.analytics-settings-inline { display:none; }
+@media(max-width:700px) {
+  .analytics-settings-inline { display:block; padding:0 20px 24px; background:#10291f; }
+  .analytics-settings-inline button { min-height:44px; padding:8px 0; border:0; background:transparent; color:rgba(255,255,255,.8); font:inherit; font-size:13px; text-decoration:underline; text-underline-offset:3px; cursor:pointer; }
+  .analytics-settings-inline button:focus-visible { outline:2px solid currentColor; outline-offset:4px; }
+  .analytics-consent:not(.analytics-consent-open) { display:none; }
+  .analytics-consent-panel { font-size:14px; line-height:1.45; }
+  .analytics-consent-panel p { margin:8px 0; }
+  .analytics-consent-actions .button { min-height:44px; padding:8px 12px; font-size:14px; }
+}

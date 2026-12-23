@@ -1,0 +1,1946 @@
+{
+  "source": "upstream-code-snapshot",
+  "files": [
+    {
+      "path": "AGENTS.md",
+      "sourceSha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
+      "copySha256": "063098f6cb31bb44c6f8fbea25b3876de7ee1e5f7d00a50dbab506f6415eb7f0",
+      "adapted": false
+    },
+    {
+      "path": "app/[lang]/[[...path]]/page.tsx",
+      "sourceSha256": "1a3dce983bc20877bdeda8d34865cdfcf2afeb2bc32ef14600c9fbd077a42cdb",
+      "copySha256": "e241fa2d4b437de8a4d0526540d10cf4e2674f0e554a2a8fb7317b03c95f33bb",
+      "adapted": true
+    },
+    {
+      "path": "app/about-media.ts",
+      "sourceSha256": "3410198e4c5bb4d73ce4c76d2184f3208a8937182914adb0a406a34281e6efc3",
+      "copySha256": "3410198e4c5bb4d73ce4c76d2184f3208a8937182914adb0a406a34281e6efc3",
+      "adapted": false
+    },
+    {
+      "path": "app/about-public.tsx",
+      "sourceSha256": "5c53b04099559522669eeddc836f178c1ae54a927bb96d9be3e7a5fd6d87cff6",
+      "copySha256": "5c53b04099559522669eeddc836f178c1ae54a927bb96d9be3e7a5fd6d87cff6",
+      "adapted": false
+    },
+    {
+      "path": "app/account-settings.tsx",
+      "sourceSha256": "ba5852c5f1d77b1c655f2bf61960c504be2c5091529e208f436b1c07f1360958",
+      "copySha256": "0d710a2199b27c694f0d54cbe90b19a2fd56aebd4a4b4b2a5e16a3941d3b7912",
+      "adapted": true
+    },
+    {
+      "path": "app/admin-modern.css",
+      "sourceSha256": "8a8f78c893d389914c8c3abaface1f9443016d5de279a6a92dec1462c8e9b067",
+      "copySha256": "8a8f78c893d389914c8c3abaface1f9443016d5de279a6a92dec1462c8e9b067",
+      "adapted": false
+    },
+    {
+      "path": "app/aktualnosci/[slug]/page.tsx",
+      "sourceSha256": "0c9928119ab4ab24e5c6a07ce68c432926a74d8af49b66abf678e74ecefa78f2",
+      "copySha256": "0c9928119ab4ab24e5c6a07ce68c432926a74d8af49b66abf678e74ecefa78f2",
+      "adapted": false
+    },
+    {
+      "path": "app/aktualnosci/page.tsx",
+      "sourceSha256": "cefe39e25332e9cdb8028acde84a09332e23168fe53f7ac088aeb609702f6a76",
+      "copySha256": "cefe39e25332e9cdb8028acde84a09332e23168fe53f7ac088aeb609702f6a76",
+      "adapted": false
+    },
+    {
+      "path": "app/analytics-runtime.ts",
+      "sourceSha256": "dff5e0afa8ccbae4da940c8aae0667ee9467550cc408c3cc4247c92c7d299039",
+      "copySha256": "89cddfbd8c356ba5da4dc6132695b23007291fd27181f0de9fc1f5c5e22e88e5",
+      "adapted": true
+    },
+    {
+      "path": "app/api/admin/site-settings/route.ts",
+      "sourceSha256": "63ceb59a7bd636f5dd308aa25f3defa8b8bc67c839ca4ad9ddf955bccf81d061",
+      "copySha256": "63ceb59a7bd636f5dd308aa25f3defa8b8bc67c839ca4ad9ddf955bccf81d061",
+      "adapted": false
+    },
+    {
+      "path": "app/api/admin/users/route.ts",
+      "sourceSha256": "2bf5f5d16636fa6916df6199071dc4b2c30136076431b2634876023ef02bc1e9",
+      "copySha256": "2bf5f5d16636fa6916df6199071dc4b2c30136076431b2634876023ef02bc1e9",
+      "adapted": false
+    },
+    {
+      "path": "app/api/appointments/hosts/route.ts",
+      "sourceSha256": "be88a45fb8aef5b3062315c60de80fcac9717d550c067362273f807fe6e941a3",
+      "copySha256": "ae800798ef5163b91e82a140bfa25a08bb55ca078c798e0668e0984ee24bc94f",
+      "adapted": true
+    },
+    {
+      "path": "app/api/auth/login/route.ts",
+      "sourceSha256": "24e0ad648027a06aba8cd2f6b23ab9c3c5957492f21cda03f59681b93d2ffa5b",
+      "copySha256": "24e0ad648027a06aba8cd2f6b23ab9c3c5957492f21cda03f59681b93d2ffa5b",
+      "adapted": false
+    },
+    {
+      "path": "app/api/auth/member-session/route.ts",
+      "sourceSha256": "dfbe6b6e6a7140ba45f3ff0dda50d6da391c08d71f274c38c0a8146421d7698e",
+      "copySha256": "dfbe6b6e6a7140ba45f3ff0dda50d6da391c08d71f274c38c0a8146421d7698e",
+      "adapted": false
+    },
+    {
+      "path": "app/api/auth/password/route.ts",
+      "sourceSha256": "3afb28235aff11f557de4f1d08d0f6b74068b17de611abf9ab9ae9d82ab83e41",
+      "copySha256": "3afb28235aff11f557de4f1d08d0f6b74068b17de611abf9ab9ae9d82ab83e41",
+      "adapted": false
+    },
+    {
+      "path": "app/api/auth/session/route.ts",
+      "sourceSha256": "08fcb5de49b623f6a1be229f11b00ab720a6be5af7585d84c38cc86d89c7e4be",
+      "copySha256": "0852870f047664da36b6633e804ff0b0c6aacd9a433766a628f05ddd6d811a3f",
+      "adapted": true
+    },
+    {
+      "path": "app/api/editorial/bulk/route.ts",
+      "sourceSha256": "3a10aff71ff77836796b72e2db2b8a5999678460caf079dc2de39eafedf1f2db",
+      "copySha256": "3a10aff71ff77836796b72e2db2b8a5999678460caf079dc2de39eafedf1f2db",
+      "adapted": false
+    },
+    {
+      "path": "app/api/events/[id]/ics/route.ts",
+      "sourceSha256": "e40aa97010f1f058d6d2f2094ad516d9442bdf53426583ad6fba91474c856d1a",
+      "copySha256": "b199b10dd7293d8f36d26d4ce250f2830695d6ade0e23f85ac7923a639ef06b1",
+      "adapted": true
+    },
+    {
+      "path": "app/api/events/images/[eventId]/[file]/route.ts",
+      "sourceSha256": "af26650a93bce7d00299f507d11009039315cf89e4d381e21dea9629ea0de73b",
+      "copySha256": "af26650a93bce7d00299f507d11009039315cf89e4d381e21dea9629ea0de73b",
+      "adapted": false
+    },
+    {
+      "path": "app/api/events/route.ts",
+      "sourceSha256": "7415ba2aa43327c105b4ea87037b9de66a7496077a2841635e30a442d1bc1c6b",
+      "copySha256": "eb2b77937508a78ea6204ea1bfc1e13bb6a5fd759506e20ca418b13ba78ee82b",
+      "adapted": true
+    },
+    {
+      "path": "app/api/events/upload/route.ts",
+      "sourceSha256": "05aaa560fc8f5f9da8730d3d0b336c7e3182fd5c0cd308a07728260b96d2ba2e",
+      "copySha256": "05aaa560fc8f5f9da8730d3d0b336c7e3182fd5c0cd308a07728260b96d2ba2e",
+      "adapted": false
+    },
+    {
+      "path": "app/api/health/live/route.ts",
+      "sourceSha256": "508425643151e8d5195623fd79dad447bd2e7cfea1d5e1ea4231bf8eca0f64b9",
+      "copySha256": "508425643151e8d5195623fd79dad447bd2e7cfea1d5e1ea4231bf8eca0f64b9",
+      "adapted": false
+    },
+    {
+      "path": "app/api/homepage/images/[file]/route.ts",
+      "sourceSha256": "e2bf1173aef9f5c35f3541cdae964ad72346082ded4bb234c3e2a973832cb22b",
+      "copySha256": "e2bf1173aef9f5c35f3541cdae964ad72346082ded4bb234c3e2a973832cb22b",
+      "adapted": false
+    },
+    {
+      "path": "app/api/homepage/route.ts",
+      "sourceSha256": "268c46f3e786b91e134dddf25bafad64cec50720a7655a646d2b765b7268105c",
+      "copySha256": "17e04f9ce283363513b5baec50ec0005194f772125aeb13e26334f18f2c340ae",
+      "adapted": true
+    },
+    {
+      "path": "app/api/homepage/upload/route.ts",
+      "sourceSha256": "019c5ed183ab0418ed6049fdb677211dd3a53312735b625b3eb6e2a2d03b29db",
+      "copySha256": "019c5ed183ab0418ed6049fdb677211dd3a53312735b625b3eb6e2a2d03b29db",
+      "adapted": false
+    },
+    {
+      "path": "app/api/news/images/[newsId]/[file]/route.ts",
+      "sourceSha256": "df7fff7f3ae9dad2e0cf52a606a1d9f751c6ceb5b6349125e23fa819b564d3c4",
+      "copySha256": "df7fff7f3ae9dad2e0cf52a606a1d9f751c6ceb5b6349125e23fa819b564d3c4",
+      "adapted": false
+    },
+    {
+      "path": "app/api/news/route.ts",
+      "sourceSha256": "e22b53ae0418d81ea2206a557c93a03e2f3a36ff4774e180fadc9f85d84e2810",
+      "copySha256": "b9e4cb0a61e085f619e6b4ef4d3eb4d9e9d7a3c46227caef9388837738e70400",
+      "adapted": true
+    },
+    {
+      "path": "app/api/news/upload/route.ts",
+      "sourceSha256": "1af5cf7c9f1600b7445bd7bb7086f53e73908a66fa453d1d5b4eaf982d2b9f28",
+      "copySha256": "1af5cf7c9f1600b7445bd7bb7086f53e73908a66fa453d1d5b4eaf982d2b9f28",
+      "adapted": false
+    },
+    {
+      "path": "app/api/performance/route.ts",
+      "sourceSha256": "e2e61745f4727d72d79e8e2105ff289fb2e445d2c128452e22acb5b55b9ab4d8",
+      "copySha256": "e2e61745f4727d72d79e8e2105ff289fb2e445d2c128452e22acb5b55b9ab4d8",
+      "adapted": false
+    },
+    {
+      "path": "app/api/sermons/[id]/audio/route.ts",
+      "sourceSha256": "88f7776d3bb1c96661eca535094c138e1830d4e6fb492c1de74a3617b9641077",
+      "copySha256": "88f7776d3bb1c96661eca535094c138e1830d4e6fb492c1de74a3617b9641077",
+      "adapted": false
+    },
+    {
+      "path": "app/api/sermons/[id]/video/route.ts",
+      "sourceSha256": "a0965916ec8c6e2712ac2ae9c22f45ec534cae1d93d16b3b1a836ae2000b8707",
+      "copySha256": "a0965916ec8c6e2712ac2ae9c22f45ec534cae1d93d16b3b1a836ae2000b8707",
+      "adapted": false
+    },
+    {
+      "path": "app/api/sermons/[id]/video/upload/route.ts",
+      "sourceSha256": "82931b76960c1af54b207dd90dbf73cf92329dbab67cd428284e29e4d818d3b1",
+      "copySha256": "82931b76960c1af54b207dd90dbf73cf92329dbab67cd428284e29e4d818d3b1",
+      "adapted": false
+    },
+    {
+      "path": "app/api/sermons/route.ts",
+      "sourceSha256": "8828ab78c77458b7dd2a5aab0f623b608827f83f3a6a7c213648b7f34f44e747",
+      "copySha256": "095b684f67dab6f6707435e09d8f45a1c6facd0aabe9bfee9522cdfcbb1f899e",
+      "adapted": true
+    },
+    {
+      "path": "app/api/sermons/upload/route.ts",
+      "sourceSha256": "48d9df853cb47b21fb96d254448ddd0422ad68fe5544976945e0c37ba83e538e",
+      "copySha256": "48d9df853cb47b21fb96d254448ddd0422ad68fe5544976945e0c37ba83e538e",
+      "adapted": false
+    },
+    {
+      "path": "app/api/support/images/[file]/route.ts",
+      "sourceSha256": "0caa5e3be808a0179e86fe7e442a8a5563017725859072ab62f57990579f636c",
+      "copySha256": "0caa5e3be808a0179e86fe7e442a8a5563017725859072ab62f57990579f636c",
+      "adapted": false
+    },
+    {
+      "path": "app/api/support/route.ts",
+      "sourceSha256": "ae7781dbc5f8eb97056b58efbcd7e20f03c2ccccf0667d028d398f4271af7c7b",
+      "copySha256": "ae7781dbc5f8eb97056b58efbcd7e20f03c2ccccf0667d028d398f4271af7c7b",
+      "adapted": false
+    },
+    {
+      "path": "app/api/support/upload/route.ts",
+      "sourceSha256": "df948f7a9d15ec94058564121f3c42b004d614aef897ccadc3a3b3a31a6c742a",
+      "copySha256": "df948f7a9d15ec94058564121f3c42b004d614aef897ccadc3a3b3a31a6c742a",
+      "adapted": false
+    },
+    {
+      "path": "app/api/weekly-prayers/images/[prayerId]/[file]/route.ts",
+      "sourceSha256": "e9b837b8c59392dd68073e175c6cd72310ac423c1a1d29d820682e215a839745",
+      "copySha256": "e9b837b8c59392dd68073e175c6cd72310ac423c1a1d29d820682e215a839745",
+      "adapted": false
+    },
+    {
+      "path": "app/api/weekly-prayers/participation/route.ts",
+      "sourceSha256": "fff4913967e855947ea3601fc307f8c825644559160f9fece9abf82da4eb8eab",
+      "copySha256": "fff4913967e855947ea3601fc307f8c825644559160f9fece9abf82da4eb8eab",
+      "adapted": false
+    },
+    {
+      "path": "app/api/weekly-prayers/route.ts",
+      "sourceSha256": "c69a7eb4fa92d92d97ed57de374e00e71dcdc68f1369d83811002346448d64e9",
+      "copySha256": "956648bd9ff4409e673f0385adc67cec7ebe4a13db50cc09ceb9b7c9952e4f99",
+      "adapted": true
+    },
+    {
+      "path": "app/api/weekly-prayers/upload/route.ts",
+      "sourceSha256": "0e3ad1faa32e838a66d10880680a9d5aadd67ce24e0f361ebb01ef21bb9533c6",
+      "copySha256": "0e3ad1faa32e838a66d10880680a9d5aadd67ce24e0f361ebb01ef21bb9533c6",
+      "adapted": false
+    },
+    {
+      "path": "app/appointment-admin.tsx",
+      "sourceSha256": "e2205b7a76e08c2b9a488170399441d822cb1ed12bad899f419854056ef20f08",
+      "copySha256": "5c08f0a8b023402f76c6c08f7ab72e0a426fc762e93e28c7196863d6698eb35c",
+      "adapted": true
+    },
+    {
+      "path": "app/appointment-lazy.tsx",
+      "sourceSha256": "c87bd8d2bbdb35d9d14dfae9f63882140b9cefcdaaa4ab615beaa0128a99730b",
+      "copySha256": "c87bd8d2bbdb35d9d14dfae9f63882140b9cefcdaaa4ab615beaa0128a99730b",
+      "adapted": false
+    },
+    {
+      "path": "app/appointment-model.ts",
+      "sourceSha256": "ebd90e0c6ea4e158ffc8b0dc7e857fb27c2eb68a2ef1de33f803635f6bb59e3b",
+      "copySha256": "ebd90e0c6ea4e158ffc8b0dc7e857fb27c2eb68a2ef1de33f803635f6bb59e3b",
+      "adapted": false
+    },
+    {
+      "path": "app/archived-sermon-data.ts",
+      "sourceSha256": "f1be9ff75f7273d03df6d7c75074c8801130465844c1623f024082e0ac16a2bb",
+      "copySha256": "2427a0fc6d9b531dd55a9ebe529810d4927f42eb2a5bf703e36dfb64a5e84d1d",
+      "adapted": true
+    },
+    {
+      "path": "app/archived-sermon-metadata.ts",
+      "sourceSha256": "a6ebf39a38d33a259da837cce796da8fe3d09ce3e593b08d1d9aa50b5122d759",
+      "copySha256": "a6ebf39a38d33a259da837cce796da8fe3d09ce3e593b08d1d9aa50b5122d759",
+      "adapted": false
+    },
+    {
+      "path": "app/archived-sermon-public.tsx",
+      "sourceSha256": "ea64a16812ae92a2d83d1c1da96c0ff570ab0fd31f4bbf29408ba504858068c7",
+      "copySha256": "ea64a16812ae92a2d83d1c1da96c0ff570ab0fd31f4bbf29408ba504858068c7",
+      "adapted": false
+    },
+    {
+      "path": "app/auth-session-request.ts",
+      "sourceSha256": "bec096092c0aa500ca9232e50ea144a4520df4b0578d2c5a6f4c3c71463c7ff6",
+      "copySha256": "bec096092c0aa500ca9232e50ea144a4520df4b0578d2c5a6f4c3c71463c7ff6",
+      "adapted": false
+    },
+    {
+      "path": "app/bible-book-translations.ts",
+      "sourceSha256": "f9d8e1568c02a20c71657207642bed5a15df70a19227a654cbb49a89223b41c4",
+      "copySha256": "1f5c1d49e8c3c5580d7401b8b20d96164777b85235abc33f3e4c96b6c9ff31dd",
+      "adapted": true
+    },
+    {
+      "path": "app/bible-books.ts",
+      "sourceSha256": "67586dd6c8647e336be78ee20483bc7ec22de029bc885f38466f96995e2de3af",
+      "copySha256": "67586dd6c8647e336be78ee20483bc7ec22de029bc885f38466f96995e2de3af",
+      "adapted": false
+    },
+    {
+      "path": "app/church-app.tsx",
+      "sourceSha256": "d5e7926f8fefcd670ce8d38091da3a36d12307d6eddce841b59fef2f8ef7339f",
+      "copySha256": "dafb1a8c7285e6f164a91b6751067ba36447506400b084fe1b41aa5950cceb95",
+      "adapted": true
+    },
+    {
+      "path": "app/church-directions.ts",
+      "sourceSha256": "205f0c1c7c1cd8ec626c6e63385aba50d2a9ee7e7e5ecbc50ae245e2d2ea552f",
+      "copySha256": "38f2b80b01ae083974e48cd6ef6e404b902fa1f9a3b861f62d3b8389fe82b6bf",
+      "adapted": true
+    },
+    {
+      "path": "app/church-schema.tsx",
+      "sourceSha256": "40afd946e21657f6efde9b07177895018abf35365977bfe41e6605cc2452b6a8",
+      "copySha256": "06d631d1c4210649d6247828df6cff194999829992f79beef0c853072899e17f",
+      "adapted": true
+    },
+    {
+      "path": "app/contact-channels-model.ts",
+      "sourceSha256": "ff451617b1c339e4b065e397c505f9bfd6b6777cd410d9373cd4e6f2ce2fd20f",
+      "copySha256": "3a76c9224c12521c8aa40dfc868ecc50dde02ca7b09aee94c482c5b0a4b82771",
+      "adapted": true
+    },
+    {
+      "path": "app/contact-channels.tsx",
+      "sourceSha256": "0c777c6cefad53bb236daa983f98f3202ff27a7f6c410956d43dd3ff66d98fac",
+      "copySha256": "0c777c6cefad53bb236daa983f98f3202ff27a7f6c410956d43dd3ff66d98fac",
+      "adapted": false
+    },
+    {
+      "path": "app/contact-public.tsx",
+      "sourceSha256": "8fcef7c883dc4c7cd4326bc903663cea57d199386ec7c9b5f27063d2027bb874",
+      "copySha256": "59e4e66e3b4fac6e1efab214d62f7bcfad69de5cc1e1fc4f9a9f6617799fa54f",
+      "adapted": true
+    },
+    {
+      "path": "app/content-bulk-model.ts",
+      "sourceSha256": "f74f65a3e4aadaf06f0d8c98fc26cb655b8fde938d0d22355f24be92aa3532eb",
+      "copySha256": "afcf72ff09bc2a40509b17f38db752676141880630fd29f2d84e99abbf54f629",
+      "adapted": true
+    },
+    {
+      "path": "app/content-bulk-server.ts",
+      "sourceSha256": "8e440a03776991db8f74aa2019cedfc67fdf45d5051d6e0a021b6c61e74c2de9",
+      "copySha256": "9b349944782e8fdd6ed2118943ed0ab44be454e059a8a2261b3605722b6b0552",
+      "adapted": true
+    },
+    {
+      "path": "app/content-bulk.tsx",
+      "sourceSha256": "1681d052c854ba7d91b25dafa443c567f74e05c6e328c098ac8d3e681769c1d1",
+      "copySha256": "b0269ad59fca7f16b31ea8335abfefa8469d256194aaa93ea6dc5cbdf496d054",
+      "adapted": true
+    },
+    {
+      "path": "app/editorial-email-login.ts",
+      "sourceSha256": "e4b036598e0321f33db789dfce8ed62a00fdfa12c56f92ec7268a7bdbd7c7183",
+      "copySha256": "7ae82c77ed1afff98b5a52c2a6b1e93888736bfada651059365cb63856ef204d",
+      "adapted": true
+    },
+    {
+      "path": "app/editorial-email-session.ts",
+      "sourceSha256": "a20adbb36ccdb93c5f50eb7544bf5379c23b13455f0950120bc6aabc3c1eb6af",
+      "copySha256": "86a2026a14c423bb82c7f3bd59d98700b590d80d0e3b5e86336526c5d0620faa",
+      "adapted": true
+    },
+    {
+      "path": "app/editorial-history.ts",
+      "sourceSha256": "27fd30f2e7fb3e07ff3edfbbe04c230cb09f2f66f6827c9fda4588b1d9dfd0d9",
+      "copySha256": "27fd30f2e7fb3e07ff3edfbbe04c230cb09f2f66f6827c9fda4588b1d9dfd0d9",
+      "adapted": false
+    },
+    {
+      "path": "app/editorial-login.tsx",
+      "sourceSha256": "e2366a7fa6a444acff1de65fa790055912a6eeb0e9a9b29c86dae4adfd60fe3f",
+      "copySha256": "b3f02d829c2aa7cff36bef59e55c495c936b781fadd6810e3da9b49627d95c29",
+      "adapted": true
+    },
+    {
+      "path": "app/editorial-navigation-model.ts",
+      "sourceSha256": "ff952ed96551c73e66fec1756dbd783dd21964bb331c21db098cb690d3cd6540",
+      "copySha256": "1704e7a7c90686daea06de639485376e4201d7ff6a2bbc1e20d0d97a4ebc82dc",
+      "adapted": true
+    },
+    {
+      "path": "app/editorial-navigation.tsx",
+      "sourceSha256": "d6d3b1bc68847d317e5c253e8a641dc776560b7ec2727b636f18f31ce4eb3c50",
+      "copySha256": "52ed19ce0ebb5805a842a6028375086fe03ea0880775bbe2c22be12e078b6f44",
+      "adapted": true
+    },
+    {
+      "path": "app/editorial-session-response.ts",
+      "sourceSha256": "24eecdf97a342e3945e0bcc401fb1e84c15c6f1013dbeb88b646c7db7dcbf8e4",
+      "copySha256": "24eecdf97a342e3945e0bcc401fb1e84c15c6f1013dbeb88b646c7db7dcbf8e4",
+      "adapted": false
+    },
+    {
+      "path": "app/editorial.css",
+      "sourceSha256": "4f69f210a8a79181beb130d9031268c801cc31f13ff47c22d5ab01aac61dffa4",
+      "copySha256": "fa0edbc457e4dea3bb8a708f1c3bb4c5f765f8bcb3a84e0620abe3b625573d0d",
+      "adapted": true
+    },
+    {
+      "path": "app/event-admin.tsx",
+      "sourceSha256": "522bf50223a86d0e2b75db76a472bf68d27e5fe05bd97df0f736a93471eef627",
+      "copySha256": "2ba780b38e6c47ace4ff7f4aee7c3fcad1e5e8703156d8bd7ab20093be64832b",
+      "adapted": true
+    },
+    {
+      "path": "app/event-content.ts",
+      "sourceSha256": "80fe2a4502bdc69be7106bdb5267635d75227430bff9787f69182d3853879c5a",
+      "copySha256": "80fe2a4502bdc69be7106bdb5267635d75227430bff9787f69182d3853879c5a",
+      "adapted": false
+    },
+    {
+      "path": "app/event-data.ts",
+      "sourceSha256": "265e19f54d457db0e3135f39b53f62716935c105c7512b98a7b0a5d2e5ecbdaa",
+      "copySha256": "252d0d286224e9b0afde9ee45022f10ce559d2e1d2379222274cfcaa0a8d9d76",
+      "adapted": true
+    },
+    {
+      "path": "app/event-media.ts",
+      "sourceSha256": "d9a356fdb343fdbfab1930f247a99d33f806e1063a3c4d09d131ae8493588008",
+      "copySha256": "d9a356fdb343fdbfab1930f247a99d33f806e1063a3c4d09d131ae8493588008",
+      "adapted": false
+    },
+    {
+      "path": "app/event-model.ts",
+      "sourceSha256": "6b06d6908733db81e2fee81d06265d7cbe851c36df11f6ec97ed56729432786e",
+      "copySha256": "15232fcea9ed835ec8554144cb615abfe34de172abd2379b73ff07a4bb4a2283",
+      "adapted": true
+    },
+    {
+      "path": "app/events-lazy.tsx",
+      "sourceSha256": "deab09307db590261fe1f11a4e48d0f1d6983ae8c57cf1f2fb28e08340b1abde",
+      "copySha256": "deab09307db590261fe1f11a4e48d0f1d6983ae8c57cf1f2fb28e08340b1abde",
+      "adapted": false
+    },
+    {
+      "path": "app/events-public.css",
+      "sourceSha256": "24a5e32dfb8eda40654e4ad7fb47c5d28feef61b956a0c80adc37d9ce4203808",
+      "copySha256": "24a5e32dfb8eda40654e4ad7fb47c5d28feef61b956a0c80adc37d9ce4203808",
+      "adapted": false
+    },
+    {
+      "path": "app/events-public.tsx",
+      "sourceSha256": "b633932dfa62a7fa17b52d0d3b1a5c6725143cafe022c72b5715f469641b4bce",
+      "copySha256": "e97db510cac573fd6ca79719a65a567b09f99451ee1e76f6a77a200618422d85",
+      "adapted": true
+    },
+    {
+      "path": "app/footer-model.ts",
+      "sourceSha256": "b1514590216a5cba9829aa3ccf3c4e8e42e9238504d6364582c91c8f0223f9eb",
+      "copySha256": "e2a2480d5530edf0a9998164f36cb9a89ebcfbd247e5c684d49ff8f53e8bb4b5",
+      "adapted": true
+    },
+    {
+      "path": "app/gathering-data.ts",
+      "sourceSha256": "63e0cc1f8568e5b5571c4e0a2258e45d209a2dcf70257c0533428c81616ee11c",
+      "copySha256": "98ecbdc0adda97d1853fa972cdbd1bdb302afe360bde97e21f68b37e245792bb",
+      "adapted": true
+    },
+    {
+      "path": "app/gatherings.tsx",
+      "sourceSha256": "348872c864028055ec6d48ef98071af97cbd6ab85820c81b33c565ddc6eff998",
+      "copySha256": "348872c864028055ec6d48ef98071af97cbd6ab85820c81b33c565ddc6eff998",
+      "adapted": false
+    },
+    {
+      "path": "app/globals.css",
+      "sourceSha256": "923803017933ed1a354eb0f548861714c57f96a8962b43ab19caa633788784f9",
+      "copySha256": "923803017933ed1a354eb0f548861714c57f96a8962b43ab19caa633788784f9",
+      "adapted": false
+    },
+    {
+      "path": "app/google-analytics.css",
+      "sourceSha256": "3d1961d5a9c67b8786e07d4438d05f056f7416defbc955c22cd43d26046b3a98",
+      "copySha256": "3d1961d5a9c67b8786e07d4438d05f056f7416defbc955c22cd43d26046b3a98",
+      "adapted": false
+    },
+    {
+      "path": "app/google-analytics.tsx",
+      "sourceSha256": "f0e908c1b30134213fbb684a8c7bb583bd15abf9364bcb704d231685aac03a45",
+      "copySha256": "a8fbfdbf5dc48a77efeaf911d86f87a88823d1d8d3ea4aa3b02db572a438aab3",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-admin.tsx",
+      "sourceSha256": "ef534cec07cdd5957beb864b63429f302295c0c1ce9d8cd2a1342c18d650fda8",
+      "copySha256": "71e9924608bc36c05d30ebaaf2823e94b77cb1b1ffb5d4b190a3548ba0b60b82",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-block.tsx",
+      "sourceSha256": "9661d02af48a91a6f3c8996da8b3636d378eeaa3368229243dc54a7e0eb42b15",
+      "copySha256": "9661d02af48a91a6f3c8996da8b3636d378eeaa3368229243dc54a7e0eb42b15",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-copy.ts",
+      "sourceSha256": "3e91f7d913ad8d9f0fb6cbe66c2612d3a061a82a1639f103c0b422ab83ef3a19",
+      "copySha256": "0e6960de83223aca0fd1386801d4e73e887cc1052face97ff2b4c9be9c3ca496",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-heading.tsx",
+      "sourceSha256": "57507bfffcb67a9c8059ee58cef987a6de4e34b0ad32490da805a2ec845974f1",
+      "copySha256": "57507bfffcb67a9c8059ee58cef987a6de4e34b0ad32490da805a2ec845974f1",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-image-processing.ts",
+      "sourceSha256": "bd66e48650bec54a857a3a83f7d889ca12739c377f87c74a2be6d3837721d8f0",
+      "copySha256": "bd66e48650bec54a857a3a83f7d889ca12739c377f87c74a2be6d3837721d8f0",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-image-sizes.ts",
+      "sourceSha256": "ff64b4fc16dbb5304d493f6b3697805df775a42bb9fa99c99a9138b091261ea0",
+      "copySha256": "ff64b4fc16dbb5304d493f6b3697805df775a42bb9fa99c99a9138b091261ea0",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-image.ts",
+      "sourceSha256": "0b05eadcec34342c81399124114d4388a63df451569a681388fdb7be693f229a",
+      "copySha256": "c0e89c9b5d5333e946d1548226c6daf060ebf8de812185c5b8fb39f63f2cf30a",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-model.ts",
+      "sourceSha256": "94a86b920a8ae1ce8a73636bd331245c3776156ba5a0922c2274ad4a20420bcf",
+      "copySha256": "b8230176acb6d30b290534ac33dad6f6ee1fc5ceeeb7584ec2c1916fdc354ab6",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-newsletter-fields.tsx",
+      "sourceSha256": "6b988d2a5ee66af0d8524fbbb36729c68d2becfaff080673cca58b310653e65b",
+      "copySha256": "bf71bd3a42db36ec00716accf961d6ff5d9aafc7c97f9a04edcb5684f5b431ce",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-newsletter-form.tsx",
+      "sourceSha256": "f67916b82f4ebf5b11fcbf8a7f9aa15c5e6db950b1e209484e810a1bdd5ed7c7",
+      "copySha256": "f67916b82f4ebf5b11fcbf8a7f9aa15c5e6db950b1e209484e810a1bdd5ed7c7",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-prayer.tsx",
+      "sourceSha256": "8bdffe562f9ff9771de009567295e37628f5afc4c711295e59759822d8b63065",
+      "copySha256": "8bdffe562f9ff9771de009567295e37628f5afc4c711295e59759822d8b63065",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-public.tsx",
+      "sourceSha256": "52472a454c6a6c00a7ac54a5661e94eb340194f2c6d20f59ca52fc1e17d46a48",
+      "copySha256": "52472a454c6a6c00a7ac54a5661e94eb340194f2c6d20f59ca52fc1e17d46a48",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-responsive-image.tsx",
+      "sourceSha256": "3b47a9fba7b15f0303cd5259fe250ecddce07f31a38c65b7daf8bb8249e9fd99",
+      "copySha256": "3b47a9fba7b15f0303cd5259fe250ecddce07f31a38c65b7daf8bb8249e9fd99",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-sections.tsx",
+      "sourceSha256": "e006bd98fce7fb2be3d511b5573639a38615d72d517f341864a10e190363c6d6",
+      "copySha256": "431ecb2b4db45f4a1ed3ac2d5959e627ccd91a454f13523749c0c533f73a1a18",
+      "adapted": true
+    },
+    {
+      "path": "app/homepage-server.ts",
+      "sourceSha256": "a04cffd1c0399c30fb095ce0cc746b4649133f63e35501fac7dc25be9087d3f2",
+      "copySha256": "a04cffd1c0399c30fb095ce0cc746b4649133f63e35501fac7dc25be9087d3f2",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-unavailable.tsx",
+      "sourceSha256": "fb7b6e0d68e11012162f53e876f98ab528667809f2d386fd5a7a3266c7d7c93a",
+      "copySha256": "fb7b6e0d68e11012162f53e876f98ab528667809f2d386fd5a7a3266c7d7c93a",
+      "adapted": false
+    },
+    {
+      "path": "app/homepage-visibility.ts",
+      "sourceSha256": "87c17fa214d8f4ec679a6d288fc15cb7e8918653bc8c7e893f4f02416ed26577",
+      "copySha256": "87c17fa214d8f4ec679a6d288fc15cb7e8918653bc8c7e893f4f02416ed26577",
+      "adapted": false
+    },
+    {
+      "path": "app/i18n.ts",
+      "sourceSha256": "ef697d30c4bd028c79dbf4765ed85870eb0f5dd872cb94d289c34911c0247ae1",
+      "copySha256": "1154fbd01e725db860dee60735c79da89141eaaf88c666a6ab4dbf2a4d97516d",
+      "adapted": true
+    },
+    {
+      "path": "app/kazania/page.tsx",
+      "sourceSha256": "d7b23f47b4c36d16f7cd6ba1608bb154a2c95f1caa3ea59b15c0f6563d0c897a",
+      "copySha256": "d7b23f47b4c36d16f7cd6ba1608bb154a2c95f1caa3ea59b15c0f6563d0c897a",
+      "adapted": false
+    },
+    {
+      "path": "app/kontakt/page.tsx",
+      "sourceSha256": "9f0dfb82a52aacd96379c2f63fe2d4960e57768be6c0564e9fa0207d0f639755",
+      "copySha256": "9f0dfb82a52aacd96379c2f63fe2d4960e57768be6c0564e9fa0207d0f639755",
+      "adapted": false
+    },
+    {
+      "path": "app/layout.tsx",
+      "sourceSha256": "5c6f05d1243b913a0885cace8b6d6ee65827e1dd455238b2b6305362ee19aca6",
+      "copySha256": "538386b92fdfd851960d240c53bab06be87beff4c8260162761222c12716ed8d",
+      "adapted": true
+    },
+    {
+      "path": "app/legacy-redirects.ts",
+      "sourceSha256": "d4b388089be9ab186accce3cd2bc2089f189222423fcdd2e4945f0d923585b5b",
+      "copySha256": "e07087b8385682dc310b26f53beedfb3e9c97cf7b5caad636c73ae63fb27446b",
+      "adapted": true
+    },
+    {
+      "path": "app/legal-content.ts",
+      "sourceSha256": "b8fd20134ee9cbba203308a03b8b8675c3f52d62420cca3662dec23d26fd3444",
+      "copySha256": "a8e1611c518f1884cdfad66be01b90f421b91734bb665039769cb18b91615f06",
+      "adapted": true
+    },
+    {
+      "path": "app/legal-copy.ts",
+      "sourceSha256": "59ac5d37d88d34bdc4e8fecf4d69034cfebb4f82792bc46bbfe33e8f0d355e28",
+      "copySha256": "b58a9351463d315e8e6cceac103c507b032ab83764398efabacf9ecca55bac90",
+      "adapted": true
+    },
+    {
+      "path": "app/legal-public.tsx",
+      "sourceSha256": "efee7407a0272526d586a0e1a375ed23ce93f258b16bcb5cff53c341582febdd",
+      "copySha256": "7081a67b7f3ce347648884f8203eebbb0738039b59f616edba089fa48af3b594",
+      "adapted": true
+    },
+    {
+      "path": "app/locale-provider.tsx",
+      "sourceSha256": "9d821be03217b83b41039f4ac53f7efa0e6000d18604f069b3e60ebef155cbeb",
+      "copySha256": "f22ebbee67bf98355e92fc6727727e617c101478be9445d0f71392d5c2c0ccf4",
+      "adapted": true
+    },
+    {
+      "path": "app/locale-routing.ts",
+      "sourceSha256": "be13af1b39af6d98b02d6cdf846ea6529d1943efdd264ec211d96af62e187a05",
+      "copySha256": "e7bc819e127dab53f88e8c25af962caca6e43c9014dad7cf0b5825fe4e5e3ccf",
+      "adapted": true
+    },
+    {
+      "path": "app/locale-server.ts",
+      "sourceSha256": "699464e81ce8cd05adf130a4f6948c67d57b26fe835ef833f5249b65a604cab7",
+      "copySha256": "43d375deecc4da3d713168f56fce08e1f9f9f9f951cdd2f1cd6f2ecdbaf5f2e2",
+      "adapted": true
+    },
+    {
+      "path": "app/localized-link.tsx",
+      "sourceSha256": "57fa4760496395cd8cb16c5db12dfa9833d57f809967767fb0e93e0c5ed806d0",
+      "copySha256": "1496c7a14d7ea3aa90f6e7bd281b655bf1cd269831a0b2172296130211518cba",
+      "adapted": true
+    },
+    {
+      "path": "app/messenger-icon.tsx",
+      "sourceSha256": "447a7122304bedfc997dee954a9abd7ec6653b19c7d3023a776e81cac0ebe771",
+      "copySha256": "447a7122304bedfc997dee954a9abd7ec6653b19c7d3023a776e81cac0ebe771",
+      "adapted": false
+    },
+    {
+      "path": "app/metadata-copy.ts",
+      "sourceSha256": "efd44ed65f4ceebc1dc1ac5d20259d4d6a2519dda21b63416508c40b7e835749",
+      "copySha256": "fa4f509bd3fbb65fd3b6c4c965f6e2ea1543a8842408800f87bd5527c6028029",
+      "adapted": true
+    },
+    {
+      "path": "app/news-article.tsx",
+      "sourceSha256": "0f90f1a2f8ca9a3ebad1034c3fc1c90d9201b9a28341a7e6acba6b20ad6ca08d",
+      "copySha256": "a7aa769a73aa62ef21b7469e2909003f352f14c8c98ec7e3eaf1c6f7b907b6b1",
+      "adapted": true
+    },
+    {
+      "path": "app/news-data.ts",
+      "sourceSha256": "936946a2a165373b57418476e4caa6300fd77a437869930bb56e560559e6d7e2",
+      "copySha256": "cd5c65149a018f8985755fd4e8d0f4ba6f8520f34ff277c837eb5424dff9ac8c",
+      "adapted": true
+    },
+    {
+      "path": "app/news-media.ts",
+      "sourceSha256": "c0a93fc5e750a6a0cf5f264e2a7d5d7612014250294d0b2478ee5717c889f83b",
+      "copySha256": "c0a93fc5e750a6a0cf5f264e2a7d5d7612014250294d0b2478ee5717c889f83b",
+      "adapted": false
+    },
+    {
+      "path": "app/news-model.ts",
+      "sourceSha256": "c5c02de364e5b5c2cdd18ec93b672e0d31411b6bb2f903544c4042b490c8d32a",
+      "copySha256": "0d88bb35e72615d6ee4956ffb88129e10137287d8b8c5ec620f2c0a17b43451e",
+      "adapted": true
+    },
+    {
+      "path": "app/news-public.tsx",
+      "sourceSha256": "b94cbf232cc3e20af8bb10b42280ddb19bbbfa94ed8346436943a2938f561022",
+      "copySha256": "aebba192a5b0c0ea2360d66476a8178d8d73a4d649a807d389196b955d53ef5b",
+      "adapted": true
+    },
+    {
+      "path": "app/news-server.ts",
+      "sourceSha256": "09572471c114fa276d49ddb16b327a0e034bcb321a110e86f7449a610101d8c9",
+      "copySha256": "ca7dd5d635740a5dc34c226dbdf3110e0a470358e56f34829501273ee1fe9117",
+      "adapted": true
+    },
+    {
+      "path": "app/not-found.tsx",
+      "sourceSha256": "8159b7a792b945b380fc4bdb91bc9554218166e64fe8465748213d5aacce0dd1",
+      "copySha256": "8159b7a792b945b380fc4bdb91bc9554218166e64fe8465748213d5aacce0dd1",
+      "adapted": false
+    },
+    {
+      "path": "app/o-nas/page.tsx",
+      "sourceSha256": "2a91c94c97824dcdf3cce2c019b90ccb3970fcb5932257e11e263be26be5a631",
+      "copySha256": "2a91c94c97824dcdf3cce2c019b90ccb3970fcb5932257e11e263be26be5a631",
+      "adapted": false
+    },
+    {
+      "path": "app/page-metadata.ts",
+      "sourceSha256": "7d869b39284758d8c1788c694c47ec0fbf225c97adf5e34dde6fea0fd8dbcef0",
+      "copySha256": "43b8a0685eda0e5cba4981c8516d665268dd8fa3ec996f83db3168d24010f06b",
+      "adapted": true
+    },
+    {
+      "path": "app/page.tsx",
+      "sourceSha256": "935112d7cb6802365ccf25e1d4524690069768b07acbf8c2dba5091dc87614b5",
+      "copySha256": "63625a972922543463451351494c4b04c0dda5941dd23885ba25e7fba4a6a561",
+      "adapted": true
+    },
+    {
+      "path": "app/password-change-model.ts",
+      "sourceSha256": "1bb9c321e83efc88abcc3b886183bf5c1190cbe7358b0fb93b9a311ed7f1a3cf",
+      "copySha256": "1bb9c321e83efc88abcc3b886183bf5c1190cbe7358b0fb93b9a311ed7f1a3cf",
+      "adapted": false
+    },
+    {
+      "path": "app/polityka-prywatnosci/page.tsx",
+      "sourceSha256": "fcfc1d2982cfe32bb45bb1f1ac3a5800bfb960fd942e3e94ce097375e052ac48",
+      "copySha256": "fcfc1d2982cfe32bb45bb1f1ac3a5800bfb960fd942e3e94ce097375e052ac48",
+      "adapted": false
+    },
+    {
+      "path": "app/prayer-participation.ts",
+      "sourceSha256": "c39ef6e1e8c9d0e8ae75113b2f091738699a116129fe8ba6090d499d646b9f98",
+      "copySha256": "c39ef6e1e8c9d0e8ae75113b2f091738699a116129fe8ba6090d499d646b9f98",
+      "adapted": false
+    },
+    {
+      "path": "app/prayer-request.ts",
+      "sourceSha256": "7d1fc0e5d39852224ed735df45d47364d099ee2443af88fe7ccbd26b3aeba856",
+      "copySha256": "7d1fc0e5d39852224ed735df45d47364d099ee2443af88fe7ccbd26b3aeba856",
+      "adapted": false
+    },
+    {
+      "path": "app/public-cache.ts",
+      "sourceSha256": "e532a58b42d5e04ddbda43b1257c2c67c72c4ec331fd7c340dc951e68d8e3302",
+      "copySha256": "e532a58b42d5e04ddbda43b1257c2c67c72c4ec331fd7c340dc951e68d8e3302",
+      "adapted": false
+    },
+    {
+      "path": "app/public-content-server.ts",
+      "sourceSha256": "9632cab5c0dfbc069a435cb1b729e19b7f43e2ba6cde8d4b10535a85c8b89e2e",
+      "copySha256": "a359aeff681475e8d5625b93f65dd887dbf231d4c22cbd0e01622cf0005a976d",
+      "adapted": true
+    },
+    {
+      "path": "app/public-footer.tsx",
+      "sourceSha256": "24cf493872f5e71abd93b0cd7282ac5379110d70958a62f12008690a75870581",
+      "copySha256": "1b8c47443f93485ea42da844b5a52d65d75efbe91ff274d78e6b9c96c2776d16",
+      "adapted": true
+    },
+    {
+      "path": "app/public-glass-material.tsx",
+      "sourceSha256": "5f4730508f4e1c8edf0dce9cfc33214250175a4c853dcf58d02696507d1ce27f",
+      "copySha256": "5f4730508f4e1c8edf0dce9cfc33214250175a4c853dcf58d02696507d1ce27f",
+      "adapted": false
+    },
+    {
+      "path": "app/public-glass.css",
+      "sourceSha256": "484fd791292edc1fa5c1addd9feeb1b3bc871a19c0cd0bfcb95c2957504738d1",
+      "copySha256": "a8fc3665339b014322dbe635e68f57d4a3a1a96acd03e343fd2b34505d2b9180",
+      "adapted": true
+    },
+    {
+      "path": "app/public-glass.tsx",
+      "sourceSha256": "6315311df7e7bb61bb2852c4ab90048e4f31e578dafa99f8c6e7beda7d67453d",
+      "copySha256": "02a07bb1d175f04f5e7a7fcda5f8d08c1ac5e9e2be729a53540a51e59750ed87",
+      "adapted": true
+    },
+    {
+      "path": "app/public-layout.tsx",
+      "sourceSha256": "2f866ff6cab80838cc326e6c72c80f6b240abb735fc130f54e6158a559d4b2af",
+      "copySha256": "3d8988384449b57e8875ec9c947d535629a90a6fcdddbdf222d18e1a0e334745",
+      "adapted": true
+    },
+    {
+      "path": "app/redakcja/layout.tsx",
+      "sourceSha256": "aea797f206d62bd2a7a5c9cf15eb5fa753383bedf2283214d36bed0842847f3a",
+      "copySha256": "d264aac0e2c4f9eed39402e5ed9d8bed6547a836b27a050621c897ded92e581b",
+      "adapted": true
+    },
+    {
+      "path": "app/redakcja/page.tsx",
+      "sourceSha256": "86f95824c39e3407556ed0c2ecba06fdc0cbe1b9b78b0326b45334a68ec6d9e3",
+      "copySha256": "86f95824c39e3407556ed0c2ecba06fdc0cbe1b9b78b0326b45334a68ec6d9e3",
+      "adapted": false
+    },
+    {
+      "path": "app/redakcja/podglad/page.tsx",
+      "sourceSha256": "21f0dc36a3038e591c5d8e6079e2013f636c45ff7b696b0d3bcb3727705ce943",
+      "copySha256": "6e0774ca07ccae2692e8843507d5f511658e0465bac0052fcedf1ba3f1f1bd37",
+      "adapted": true
+    },
+    {
+      "path": "app/rich-text-editor.tsx",
+      "sourceSha256": "daa24152de931031ae61cb4e9861a24edebc32176c72bf6b481e7c5591cae483",
+      "copySha256": "1ef3c1e5bd70ef5510d2b45116610968283899752ff7c85c2894bd0c0c658575",
+      "adapted": true
+    },
+    {
+      "path": "app/rich-text.ts",
+      "sourceSha256": "75854620c0e8b1827f96379dd4d600893fadf9a11e82b0b75465b8b4d3f883f8",
+      "copySha256": "75854620c0e8b1827f96379dd4d600893fadf9a11e82b0b75465b8b4d3f883f8",
+      "adapted": false
+    },
+    {
+      "path": "app/robots.ts",
+      "sourceSha256": "e50a596106f678e5cf66d137237b0045084e7090d2c4ed445f4004eb2f63b133",
+      "copySha256": "f7200efc637e7f1e895b450e61a7cad5b4bfe49a4a95a70e9a69a2f30600daba",
+      "adapted": true
+    },
+    {
+      "path": "app/sermon-admin.tsx",
+      "sourceSha256": "b819f28f290b45ce5447415382b1b2a5989139232cc48e30a1f7a22ef09c67d7",
+      "copySha256": "287f115b42b0f9c12cf46fafd0c598d5542f7b43f720630321e845046c2a4b10",
+      "adapted": true
+    },
+    {
+      "path": "app/sermon-audio.tsx",
+      "sourceSha256": "7c9cf2cdeb1aa5cbeb4f36431d3212106e2c246211b7b4ee7b0f27945be754ab",
+      "copySha256": "376917ebb357a698bf9ca581d71252191c8f3cae1d2495bf78d0882177629c09",
+      "adapted": true
+    },
+    {
+      "path": "app/sermon-library.tsx",
+      "sourceSha256": "5d0d0dfb2e6a1e89bcbfd036e9f9ed36011fc3527d05a7ba196479dd8949383e",
+      "copySha256": "5d0d0dfb2e6a1e89bcbfd036e9f9ed36011fc3527d05a7ba196479dd8949383e",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-link.ts",
+      "sourceSha256": "bef34dea488929918928d208192c8a15e60ca230b03500f55c774f1113f34749",
+      "copySha256": "bef34dea488929918928d208192c8a15e60ca230b03500f55c774f1113f34749",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-metadata-field.tsx",
+      "sourceSha256": "209b3e4355e1a21282d9d07b4c783a83c87b16388045f7217d9e232c209b36f7",
+      "copySha256": "0757a141fd86015d6a5f7153a8d5ed051a20da0cba8a56efb072d129d46abb35",
+      "adapted": true
+    },
+    {
+      "path": "app/sermon-mini-player.tsx",
+      "sourceSha256": "cd5fda5615dbb3a3c6388a8d3feb701c95bd6be1d36c704dfdc2163ea1a14372",
+      "copySha256": "cd5fda5615dbb3a3c6388a8d3feb701c95bd6be1d36c704dfdc2163ea1a14372",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-model.ts",
+      "sourceSha256": "9e76b528bef2ec41e817a48e560205198887534fae9af6dbdd820a70a0d78ab1",
+      "copySha256": "646c72f336efaf6786136d3d4c32c1340ee888891c36f6b44343be89b65418de",
+      "adapted": true
+    },
+    {
+      "path": "app/sermon-progress.ts",
+      "sourceSha256": "ae67358b6154fce9b38faf4be45ab3dd7ee11725ba3bd98f1b50ab8c63506f8e",
+      "copySha256": "ae67358b6154fce9b38faf4be45ab3dd7ee11725ba3bd98f1b50ab8c63506f8e",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-public.css",
+      "sourceSha256": "554cf6ae0724120a445ff65d4ccddf282cf3ddcfefa390ad85916ab1039a3c09",
+      "copySha256": "554cf6ae0724120a445ff65d4ccddf282cf3ddcfefa390ad85916ab1039a3c09",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-video-compress.ts",
+      "sourceSha256": "fa243a55f2abf1b8bd9046bb19a0ef8c7fd62a51cce8b35d680334dbb5a8a666",
+      "copySha256": "fa243a55f2abf1b8bd9046bb19a0ef8c7fd62a51cce8b35d680334dbb5a8a666",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-video-compress.worker.ts",
+      "sourceSha256": "e6c1a4d768232fd849d67da12c7923cc707268719753ae4df3a05fafa9815852",
+      "copySha256": "e6c1a4d768232fd849d67da12c7923cc707268719753ae4df3a05fafa9815852",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-video-editor.tsx",
+      "sourceSha256": "0477edfdea7a830d57c8d8c505026c0b90b91221774e442cb843bdf96080741c",
+      "copySha256": "fbb06d7faf442310de9ffb8fa4f1b8e62256c7abc88fd8940d7e29c54f06c09f",
+      "adapted": true
+    },
+    {
+      "path": "app/sermon-video-store.ts",
+      "sourceSha256": "675383f610725bf48fc62206f5924c1c946e58f3d005eb5f6c88ad69ec7d11c4",
+      "copySha256": "675383f610725bf48fc62206f5924c1c946e58f3d005eb5f6c88ad69ec7d11c4",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-video-upload-client.ts",
+      "sourceSha256": "c46f2c51e9968fc55aa76317393964fd96e8fca6bad079111450a39edd58967c",
+      "copySha256": "c46f2c51e9968fc55aa76317393964fd96e8fca6bad079111450a39edd58967c",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-video-upload-model.ts",
+      "sourceSha256": "6fffdf92bb9ed56454c0e8933b05291654f5ca05dac4578f5bc0b2134ce12464",
+      "copySha256": "6fffdf92bb9ed56454c0e8933b05291654f5ca05dac4578f5bc0b2134ce12464",
+      "adapted": false
+    },
+    {
+      "path": "app/sermon-video-upload-server.ts",
+      "sourceSha256": "35e82d6660e3acafce1075a68cba845c5735ace702836792a8ef0ef386ffa48f",
+      "copySha256": "35e82d6660e3acafce1075a68cba845c5735ace702836792a8ef0ef386ffa48f",
+      "adapted": false
+    },
+    {
+      "path": "app/sermons-public.tsx",
+      "sourceSha256": "8cefc9c470d6bbdcec3132ff78a6a3e989231fe68be9ed82ed871fc20677c10d",
+      "copySha256": "693957b934dcb2c3f39063e57614d1b20d4aaf074651de5a510fdf7b6d2c23ae",
+      "adapted": true
+    },
+    {
+      "path": "app/sermons-server.ts",
+      "sourceSha256": "adebc082a73cabf8628b864d52b239a3fdc43c7ceace252d48dc975d4dfa37b6",
+      "copySha256": "adebc082a73cabf8628b864d52b239a3fdc43c7ceace252d48dc975d4dfa37b6",
+      "adapted": false
+    },
+    {
+      "path": "app/share-image/[lang]/route.tsx",
+      "sourceSha256": "a98bc47b1dce40ae9c42a7b2d5ac6f9e83656bfac87e934f7d6fcb60bc2b4294",
+      "copySha256": "4ae608d6cc4fcc5bee80b36361543a8306085847532e40facc59313c08d1a84a",
+      "adapted": true
+    },
+    {
+      "path": "app/site-image-render.ts",
+      "sourceSha256": "ede55c1122cd24f24ae87fe28052761b51dfcaeec40cdcae370e349a123cf448",
+      "copySha256": "ede55c1122cd24f24ae87fe28052761b51dfcaeec40cdcae370e349a123cf448",
+      "adapted": false
+    },
+    {
+      "path": "app/site-image-server.ts",
+      "sourceSha256": "df3cca3cbcad6c06c4d2201aff24596b2e108111c55199284ac05d27bb419f41",
+      "copySha256": "df3cca3cbcad6c06c4d2201aff24596b2e108111c55199284ac05d27bb419f41",
+      "adapted": false
+    },
+    {
+      "path": "app/site-image-source.ts",
+      "sourceSha256": "d7b7d4a1eabe31641c4f799ee69e8576cb3a08c50075a69e2ae52be5fd2d7c92",
+      "copySha256": "d7b7d4a1eabe31641c4f799ee69e8576cb3a08c50075a69e2ae52be5fd2d7c92",
+      "adapted": false
+    },
+    {
+      "path": "app/site-image-upload.ts",
+      "sourceSha256": "92ccfe4f9430c7f19109497756339a13358e8e8fb58d28406e8dd774dce5e3b6",
+      "copySha256": "92ccfe4f9430c7f19109497756339a13358e8e8fb58d28406e8dd774dce5e3b6",
+      "adapted": false
+    },
+    {
+      "path": "app/site-image.ts",
+      "sourceSha256": "4511fa967c003c095b0a939449b6fc4c8e2e8d0aea5f77def9f09db219258e3b",
+      "copySha256": "4511fa967c003c095b0a939449b6fc4c8e2e8d0aea5f77def9f09db219258e3b",
+      "adapted": false
+    },
+    {
+      "path": "app/site-settings-admin.tsx",
+      "sourceSha256": "1d74b5c196b1b191465d28a266eab15ab7e9a8d6b0e9768cebbfc03b5589154c",
+      "copySha256": "1e03f44c2b6cb67889f9e626e2285032819add47c741e74f8e1161024fbbfe32",
+      "adapted": true
+    },
+    {
+      "path": "app/site-settings-model.ts",
+      "sourceSha256": "f91740bd856cf2cc7bb51905240b677eafd5035f1b59d1fbf663a6da498ecd07",
+      "copySha256": "f91740bd856cf2cc7bb51905240b677eafd5035f1b59d1fbf663a6da498ecd07",
+      "adapted": false
+    },
+    {
+      "path": "app/site-settings-server.ts",
+      "sourceSha256": "90eff539f55c322bf8e314480bb1db19294a362ad01e8f344afe447f78a94840",
+      "copySha256": "90eff539f55c322bf8e314480bb1db19294a362ad01e8f344afe447f78a94840",
+      "adapted": false
+    },
+    {
+      "path": "app/sitemap.ts",
+      "sourceSha256": "2cd2c6be565194ed64b7418912afb6f8366c42ff9f4d9e54f12335d5fab338c1",
+      "copySha256": "ec7c98bf5fe8d9f92c8468a7fe4a2604df9b956fc414446b669410bf3eebf29e",
+      "adapted": true
+    },
+    {
+      "path": "app/social-icon.tsx",
+      "sourceSha256": "e70fd359d463970c6ddfc30066c9bc58bfba32dfb2a29d641f93a3c39c896ca5",
+      "copySha256": "e70fd359d463970c6ddfc30066c9bc58bfba32dfb2a29d641f93a3c39c896ca5",
+      "adapted": false
+    },
+    {
+      "path": "app/social-news-public.tsx",
+      "sourceSha256": "3939993b7d37977031e6d7f79b88da61656a4f4aa03a772376872edbb925e365",
+      "copySha256": "3939993b7d37977031e6d7f79b88da61656a4f4aa03a772376872edbb925e365",
+      "adapted": false
+    },
+    {
+      "path": "app/storage-path.ts",
+      "sourceSha256": "b77c81fbb93a637d2dfed4157f3cd42b73c69f581cc73d5f0b7a19ee34be902f",
+      "copySha256": "c4c52ea3802b7e310de0bfacadf319488f34523cd8e5646bfc3a20a91c0b6898",
+      "adapted": true
+    },
+    {
+      "path": "app/supabase-server.ts",
+      "sourceSha256": "cae5f08f7041df02b5870bbfd47de69ceb2135f0036c3f1274a292f8c7ca3ee1",
+      "copySha256": "965cee1a32e09862c3bec79c5ca0763076ae4e9c2b32462f90edc9a70e2573cd",
+      "adapted": true
+    },
+    {
+      "path": "app/support-admin.css",
+      "sourceSha256": "13dfaa9ef41db40366bcf256e08d6feb49d4167a71361611a2d28a2521ee35f5",
+      "copySha256": "13dfaa9ef41db40366bcf256e08d6feb49d4167a71361611a2d28a2521ee35f5",
+      "adapted": false
+    },
+    {
+      "path": "app/support-admin.tsx",
+      "sourceSha256": "7e7ee9f2ce159186a217a59f073122092a2cfd0c35e413893af1e0897cecc063",
+      "copySha256": "6eb48b9ed29caea7bc7e8506822de8468f96b207103b93eeb5c3746773c21885",
+      "adapted": true
+    },
+    {
+      "path": "app/support-card.tsx",
+      "sourceSha256": "26fa59c929486813f19ff91bb7f1d495b9b6f4dbd479cb2c895bbe5c75dc265b",
+      "copySha256": "1d95fcc774fb1418d5d23727379a8799b5858581f99b8adfffca6034b5c4e29f",
+      "adapted": true
+    },
+    {
+      "path": "app/support-copy-field.tsx",
+      "sourceSha256": "7c3798faac5a06de486361083668c6b9b416114e1f29043d6cf9356d73815dbb",
+      "copySha256": "aff855a00869a627134a03fe2a8dce07073bd494200f7b094051fe600ac56a46",
+      "adapted": true
+    },
+    {
+      "path": "app/support-copy.ts",
+      "sourceSha256": "2eff8b70821367b5dc76a2ea9642eaa8cd89ab78091f2abf876af32549eed46c",
+      "copySha256": "da3505ad0f54211205f02f8210ad9e85f60e376c4368c7b1135805ff823a4f55",
+      "adapted": true
+    },
+    {
+      "path": "app/support-display.ts",
+      "sourceSha256": "df8f0a1e1815e9bc134b11d2c942b38de138efa49ea174c33c3f8ca58d3b7365",
+      "copySha256": "4f8fb48fd319bcf00bc1504876d6a4eeac6ee53f73441e047578f2e2524eca5d",
+      "adapted": true
+    },
+    {
+      "path": "app/support-image.ts",
+      "sourceSha256": "81db55b0d51883ec111d7647461b6c91e2864472351e4be926d0fd7001b7ef63",
+      "copySha256": "81db55b0d51883ec111d7647461b6c91e2864472351e4be926d0fd7001b7ef63",
+      "adapted": false
+    },
+    {
+      "path": "app/support-model.ts",
+      "sourceSha256": "ea5c314a61477e5c2642cd3bf12a1e7d82b1a1294c5c699501871a5ff65df77f",
+      "copySha256": "bdf6707065a0c77f1671c09147ef77123a175ef2ecb62e3e3dc70a1ab9d9c52d",
+      "adapted": true
+    },
+    {
+      "path": "app/support-public.tsx",
+      "sourceSha256": "a5076e7365d7f8e79bde4281809f6cc91b3725c9bd6f6836804b827b39318ae5",
+      "copySha256": "a5076e7365d7f8e79bde4281809f6cc91b3725c9bd6f6836804b827b39318ae5",
+      "adapted": false
+    },
+    {
+      "path": "app/support-server.ts",
+      "sourceSha256": "492f22710cd59a0d3bfba0d8ead4533b73fb2346e3114567d986de10304da731",
+      "copySha256": "55e9902b777094849ab194873fd9e58ae2c721c4cd1a121e0afc069c47ec2e4e",
+      "adapted": true
+    },
+    {
+      "path": "app/support.css",
+      "sourceSha256": "7b92fa0cef657cdb70a141f0b80ebec6cf22818fcd9aa64b8d4649bc6e49ba02",
+      "copySha256": "7b92fa0cef657cdb70a141f0b80ebec6cf22818fcd9aa64b8d4649bc6e49ba02",
+      "adapted": false
+    },
+    {
+      "path": "app/umow-spotkanie/appointment.css",
+      "sourceSha256": "541a069b39f057a51fd476a0687d311eb163d42cedd0819651b48e48ce1cddcc",
+      "copySha256": "541a069b39f057a51fd476a0687d311eb163d42cedd0819651b48e48ce1cddcc",
+      "adapted": false
+    },
+    {
+      "path": "app/umow-spotkanie/layout.tsx",
+      "sourceSha256": "ec5870f14f94989925710c0c1da047672b34de91aab01819b0687c317b2e88eb",
+      "copySha256": "ec5870f14f94989925710c0c1da047672b34de91aab01819b0687c317b2e88eb",
+      "adapted": false
+    },
+    {
+      "path": "app/umow-spotkanie/page.tsx",
+      "sourceSha256": "30c1e5f2b7c644119de6f4e1f212a914775d5a11e3d2b1d980149b086413627d",
+      "copySha256": "30c1e5f2b7c644119de6f4e1f212a914775d5a11e3d2b1d980149b086413627d",
+      "adapted": false
+    },
+    {
+      "path": "app/user-admin.tsx",
+      "sourceSha256": "ad90cc25a0a537d751f262fcce516d286afeaed8c9afc045ab9e4de15822aa52",
+      "copySha256": "ea24e666f0bb3d2cd1c3b28c2eb23ed3385e58b65828cf6086e177cfe1c34fd6",
+      "adapted": true
+    },
+    {
+      "path": "app/web-vitals-reporter.tsx",
+      "sourceSha256": "a7a1987122940ce9c280661f4571889509d3c1dc180d36d1c5061cc1485455c1",
+      "copySha256": "a7a1987122940ce9c280661f4571889509d3c1dc180d36d1c5061cc1485455c1",
+      "adapted": false
+    },
+    {
+      "path": "app/weekly-prayer-admin.tsx",
+      "sourceSha256": "8ad7e8edcab9e89a473013be4c612ca6099eab8c2bedb990fd6c515b7437a046",
+      "copySha256": "7fbc3d487895e561505e8d67d6831c79a626c2d0d505d28fac043d5e2a9aaaee",
+      "adapted": true
+    },
+    {
+      "path": "app/weekly-prayer-content.ts",
+      "sourceSha256": "6f09b3f7f5d29826d0825aecb58b1910fd2d6ecc8f0422c80a943c5a67d6b61a",
+      "copySha256": "6f09b3f7f5d29826d0825aecb58b1910fd2d6ecc8f0422c80a943c5a67d6b61a",
+      "adapted": false
+    },
+    {
+      "path": "app/weekly-prayer-model.ts",
+      "sourceSha256": "b4ed45678f159347383eb0964776eca77d804f155f7216bd7df2fb30d8ff6d4b",
+      "copySha256": "d4fabf8b8f4c6a4b7974faa59012b50afbd484c191b352a414a42c76b49baaca",
+      "adapted": true
+    },
+    {
+      "path": "app/weekly-prayer-public.tsx",
+      "sourceSha256": "44408dd55551c4f2e252af36951da5013a233c4020501a03486604ad4ca6fa5d",
+      "copySha256": "df789588d09c890e0cb3658474c978474a5f9569d1112f20a3c801b086808ead",
+      "adapted": true
+    },
+    {
+      "path": "app/weekly-prayer-server.ts",
+      "sourceSha256": "e1b28a8f7021cddbf0bb4407a9435dd589751fe4afabe846e136ddf82b114281",
+      "copySha256": "97df19abf42265dacc03245c3cf83df494887bfdd33a3ac64e4c32e8a6f57942",
+      "adapted": true
+    },
+    {
+      "path": "app/wesprzyj-nas/[slug]/page.tsx",
+      "sourceSha256": "d6cfede5b192dda9e10c4b24f48e9a5ede22d2fbdef4a21f19694713a50e2de1",
+      "copySha256": "d6cfede5b192dda9e10c4b24f48e9a5ede22d2fbdef4a21f19694713a50e2de1",
+      "adapted": false
+    },
+    {
+      "path": "app/wesprzyj-nas/page.tsx",
+      "sourceSha256": "68fcdc6fd1c6fda1a85d31649f356d92b4cf86391710715b9483817efaf29b44",
+      "copySha256": "68fcdc6fd1c6fda1a85d31649f356d92b4cf86391710715b9483817efaf29b44",
+      "adapted": false
+    },
+    {
+      "path": "app/wydarzenia/[slug]/page.tsx",
+      "sourceSha256": "7def252ceb6b625be46a8c1bce2ab8c83dbfb57cd8a7dc59591fe75c7f500ff1",
+      "copySha256": "7def252ceb6b625be46a8c1bce2ab8c83dbfb57cd8a7dc59591fe75c7f500ff1",
+      "adapted": false
+    },
+    {
+      "path": "app/wydarzenia/page.tsx",
+      "sourceSha256": "0d56eb8b82be6b36f1a402b1bbe4881e206f2ac878ea9deb9f3415b4a2c487a2",
+      "copySha256": "0d56eb8b82be6b36f1a402b1bbe4881e206f2ac878ea9deb9f3415b4a2c487a2",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/accordion.tsx",
+      "sourceSha256": "a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+      "copySha256": "a4f153089ba886dfcf73fac26b5c01ca933fa12fbe88df6fb723912bfffdfbb0",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/alert-dialog.tsx",
+      "sourceSha256": "9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+      "copySha256": "9a8d950f2b9b4352d5ebb762fb44d5c28c2d353aa29712071973656a8736e311",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/alert.tsx",
+      "sourceSha256": "2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+      "copySha256": "2cc59b5f7bda91c1670884b1bf46bfc8a2a6f226cef184f5762acc037188885b",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/aspect-ratio.tsx",
+      "sourceSha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+      "copySha256": "b1c157886236782cb92d8fbcd4749532aaf6d8aabefd6e157ca40358f902f407",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/attachment.tsx",
+      "sourceSha256": "ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+      "copySha256": "ae8a25dd1a896d3964e3ef54d97e51221b418cde287dfd794428b89951c5c790",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/avatar.tsx",
+      "sourceSha256": "58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+      "copySha256": "58a846bf1617b94b9681921db9b8461d0145f311424663d11678a06b6153cb34",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/badge.tsx",
+      "sourceSha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "copySha256": "46a0de5224f6a5d5d63d45246534288518dce888f031064bff925bbc7fe6ad97",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/breadcrumb.tsx",
+      "sourceSha256": "d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+      "copySha256": "d4c0831bba2212e778248f54a6ace6ef378df8bba4616d1abf27787a31eabae5",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/bubble.tsx",
+      "sourceSha256": "870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+      "copySha256": "870cc0c5cfc8a515053f7e41e706a6bd017a909b45f1305fd3b164a52cc4483b",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/button-group.tsx",
+      "sourceSha256": "784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+      "copySha256": "784c89d8ee683e1bc972ae69e6ea8225a7f63abe22aa1b5fc3423ae8a2a399c0",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/button.tsx",
+      "sourceSha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "copySha256": "cc36af0f8b5019c33cc039fbf03bb952a513072b15b55b53c592b78af3e5f4c4",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/calendar.tsx",
+      "sourceSha256": "3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+      "copySha256": "3855fbe0d3f8ad3a4b93071f98b76a9f6782d46ec8b05f5d2ddbee1e4e39bc84",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/card.tsx",
+      "sourceSha256": "c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+      "copySha256": "c48dd3b96be90a7066f1aebf294f0af9d00ebcdc367d5d4aca55429ade570c1c",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/carousel.tsx",
+      "sourceSha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "copySha256": "b7ea0dda3903d972c186f739e23da61f547bc83b5a0bf13b16856577846d5fc3",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/chart.tsx",
+      "sourceSha256": "45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+      "copySha256": "45aa5ea4a386f4fb5b8869ff4bab3a08cf89255190ee322043baf84c3e950b6a",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/checkbox.tsx",
+      "sourceSha256": "b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+      "copySha256": "b23ab9d4deeedf2ac8f512c368361ede681aa383437ef48563a6f9b7dbe95f27",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/collapsible.tsx",
+      "sourceSha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+      "copySha256": "c6598e5584f4258b5d9fefadbc5ad6a66888ad58729f4b634a0bb2d9c513188b",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/combobox.tsx",
+      "sourceSha256": "2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+      "copySha256": "2d68e78b2dc7e38a085f222dede60a80b4f8229a6e91732c484605e204d46735",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/command.tsx",
+      "sourceSha256": "361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+      "copySha256": "361193df1e3d64a9e9b5048f045264782fcb387aab3f00f2b805fdcbf538b16a",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/context-menu.tsx",
+      "sourceSha256": "2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+      "copySha256": "2cf1fcf59df0649a3e2a126d1df2f639145f6b6bf5689ee54af1f40ab1245017",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/dialog.tsx",
+      "sourceSha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "copySha256": "dce39c6adc47d997bd2567f8b7a72f466b0134715105cd42f9194007b8ecdb14",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/direction.tsx",
+      "sourceSha256": "84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+      "copySha256": "84ae2ad658207f0e0f367978e5508cd8027cd00c29c41d3d13db21a708c3d1e6",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/drawer.tsx",
+      "sourceSha256": "cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+      "copySha256": "cb6eaf58eb0757ca91af284e5d925b89a42ad7eb19cb3f44c575a3487aa9350f",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/dropdown-menu.tsx",
+      "sourceSha256": "98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+      "copySha256": "98f0dcdae38225b73734aceeb9213dd751fea2c72ea520df31003cd133deac8a",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/empty.tsx",
+      "sourceSha256": "ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+      "copySha256": "ae95bdcf367a076ae02e7925f14522a148798f72d9651749c6d55497dba584c0",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/field.tsx",
+      "sourceSha256": "ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+      "copySha256": "ba67d76f017ac059fc86cf8c344e0b2991c4322d3619e125498c19b87f6eefbd",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/form.tsx",
+      "sourceSha256": "315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+      "copySha256": "315b46bb75ab7d1c6061b5d750aa4bedf6e7a455e15e2d7f9182f053d5972b1e",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/hover-card.tsx",
+      "sourceSha256": "f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+      "copySha256": "f5d8df42c59370ec14d61bcc54f7d68e9bb7dfa0d6a872b2f7cffc2aafbf23b8",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/input-group.tsx",
+      "sourceSha256": "6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+      "copySha256": "6afbd58fea4c438e6252dc4568bddc122e84ababead4ad5cee50ace01100c9a0",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/input-otp.tsx",
+      "sourceSha256": "161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+      "copySha256": "161946daa89f0eda2575b9271c0494e35807c4ffb55598a49f67160c17fec299",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/input.tsx",
+      "sourceSha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "copySha256": "8c4612a7c41319ac5049daa3b34b080f9784b6245c17780eb87c127e58e473db",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/item.tsx",
+      "sourceSha256": "6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+      "copySha256": "6e2144d6d87142dbbe56d568810bf546318c8aa661447ebb0d76ebbf382cb45f",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/kbd.tsx",
+      "sourceSha256": "6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+      "copySha256": "6088c3a5432338b1719c17e9b5d0e1fa74fd1f66060f248fc88909d33a82cd13",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/label.tsx",
+      "sourceSha256": "a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+      "copySha256": "a476e41f08b9de5bd447de66a33d8bc2ad18f2fa6b96c064778bab4b6f439f4c",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/marker.tsx",
+      "sourceSha256": "3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+      "copySha256": "3d798763f094b2bb5e7ade2d5cd1b9bab498bc8ca7fd4cfaf4e5835bdedc34a0",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/menubar.tsx",
+      "sourceSha256": "9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+      "copySha256": "9243af8afcea03703398ccd1c2a8c0a87ad6cbaf2bd272fb609f5b79fe46aebb",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/message-scroller.tsx",
+      "sourceSha256": "bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+      "copySha256": "bb7660a248e4e9589c3816c7c1c199ea1381a70d2c8476ae895b567a7a4d86cf",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/message.tsx",
+      "sourceSha256": "9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+      "copySha256": "9d2952bf3b641081f09aa2739535e6bbd1be0a4946789752a2c20d8aaef43185",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/native-select.tsx",
+      "sourceSha256": "007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+      "copySha256": "007516b111fca8c98a6c40c94ab91bb68cc5b52afce1ed1f5e510c3d86e7347c",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/navigation-menu.tsx",
+      "sourceSha256": "889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+      "copySha256": "889d358a77de88e9cb6f39ea4895ea4c76eaf01d731b74e44f1c41e97a78a044",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/pagination.tsx",
+      "sourceSha256": "374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+      "copySha256": "374ad135c3d4ff3ec080a0009cd9745cdd0e12faa89d2b0e86074f11e5127fd1",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/popover.tsx",
+      "sourceSha256": "31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+      "copySha256": "31c350309ff5d3034e6ecf1b0eda75ba8855bdbf987fc7ad6d71f0ef07c5a447",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/progress.tsx",
+      "sourceSha256": "c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+      "copySha256": "c8c26e8f5f041c3cdf4915347dc1d9c022f9448f149990fadcaf303e952fa57d",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/radio-group.tsx",
+      "sourceSha256": "fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+      "copySha256": "fe5ce39636d0818c2bf9c4eebddff893d1225fa2c81b5fa4bb8cbb39a8c913ce",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/resizable.tsx",
+      "sourceSha256": "bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+      "copySha256": "bc63958467aa00557c551bb0d96a5ae4c965c1e1ba2380e595949d933b132f7c",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/scroll-area.tsx",
+      "sourceSha256": "8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+      "copySha256": "8bd9d986b2844c9a87de825c6de4787b6739b36c3dc9a05ccf3eb107160e4043",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/select.tsx",
+      "sourceSha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "copySha256": "0b796a108a4eb5ba52d9ad938b7aea36dc56ae66c703a6d0a23dbc24f96daff3",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/separator.tsx",
+      "sourceSha256": "6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+      "copySha256": "6da346505c8629a4668420d2a5ca48891383bbe0b0ceb14163537c671879427e",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/sheet.tsx",
+      "sourceSha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "copySha256": "63863cf2df8f8973e52b3459ac9bdbf81be1262dbc70eb53d5271ffb03488e16",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/sidebar.tsx",
+      "sourceSha256": "4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+      "copySha256": "4a8d73e7730a2b1fcecfca31299ed26db65c2307b84197a59c6ec7c01c7ad28e",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/skeleton.tsx",
+      "sourceSha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+      "copySha256": "ba48dd5be5a6a1378bd4e011028654b5bf419f1e7d20ee4b9f8330c1264e7239",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/slider.tsx",
+      "sourceSha256": "0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+      "copySha256": "0e37484f4b416e79ac18c655cac961aefacf6e67085cfc2b320ea8af545635a3",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/sonner.tsx",
+      "sourceSha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "copySha256": "13ccc9b0fe4248e622f83a1d3b2f0566b72b5e04162d7d0c8db8945ecc71b55f",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/spinner.tsx",
+      "sourceSha256": "3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+      "copySha256": "3e6e6e8d37fb4069f8e43e55318f8db06fbc36e6c8be0096da3c9337c1c798b9",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/switch.tsx",
+      "sourceSha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "copySha256": "386d4d4deb39f34126f9700fe9bf5393d238485dd94018bba9d154dda84c62ae",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/table.tsx",
+      "sourceSha256": "20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+      "copySha256": "20e5a7f224959c6b75802995706a97e9da171f693d4b6b1b436388fcd9df96f3",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/tabs.tsx",
+      "sourceSha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "copySha256": "865d0194331b9b2be36723fa79d3575dc83078b4cb941cafee87cb72fc2cff46",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/textarea.tsx",
+      "sourceSha256": "253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+      "copySha256": "253cdeb487c73beaaccdf47fc163e36e7d5b7ae6ddf09a4f64998a109a112979",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/toggle-group.tsx",
+      "sourceSha256": "69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+      "copySha256": "69f643e889e933f05c1439084480d8646f66a161c7d1cf0730ee926382ade35e",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/toggle.tsx",
+      "sourceSha256": "ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+      "copySha256": "ba4d0b0a2b2fee75dc36dfc19e32082e721024b919050c97fd5dc70faa924e16",
+      "adapted": false
+    },
+    {
+      "path": "components/ui/tooltip.tsx",
+      "sourceSha256": "a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+      "copySha256": "a0784eb77831a799fad7991df4f1b666f876201565a80175e1aa68733574a2e4",
+      "adapted": false
+    },
+    {
+      "path": "components.json",
+      "sourceSha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "copySha256": "31f4ca67a4a62572571003d3d5aac85ee6fbfca67a192924bac6b168d95e98fd",
+      "adapted": false
+    },
+    {
+      "path": "deploy/editorial-navigation.test.mjs",
+      "sourceSha256": "a2e09be63916349e6a803855940a275fd2f1af45aab8895efcc4e06e2be1e369",
+      "copySha256": "7e33f24678c77a34620f2bacec22f2f2cf3e455d96fe5b3ac0f621167c7308a3",
+      "adapted": true
+    },
+    {
+      "path": "deploy/load-server.mjs",
+      "sourceSha256": "9c117cb5ab21be3542b0aeb141db7809d7187de63ee505ee2747a9c62b871947",
+      "copySha256": "227b1bb5d82689a252da29639667f740c095c316d77ea77cab6bb4b197339250",
+      "adapted": true
+    },
+    {
+      "path": "deploy/password-change.test.mjs",
+      "sourceSha256": "00c8dabf0072c0fa61b7e1e71cdb5ada4f5a3aabaf098d12c65e1062ce397630",
+      "copySha256": "ccda508a40002a0bd0896b3d7b1bb32a28e27d1f120f7871561ad6b4b895d5e4",
+      "adapted": true
+    },
+    {
+      "path": "eslint.config.mjs",
+      "sourceSha256": "eeda7faabe9560fa9fdb26675b0011fa78461ca7061989732f5da9245b87e315",
+      "copySha256": "eeda7faabe9560fa9fdb26675b0011fa78461ca7061989732f5da9245b87e315",
+      "adapted": false
+    },
+    {
+      "path": "hooks/use-mobile.ts",
+      "sourceSha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "copySha256": "ad0936f84f1df79d3697bfbff9c18f8ad58431c1cbaf2359c6a853b0fcc9f28b",
+      "adapted": false
+    },
+    {
+      "path": "lib/utils.ts",
+      "sourceSha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "copySha256": "53f3d3d070f0a9082934da25b875f9499855c2b0693868dd28be8c23d8730f68",
+      "adapted": false
+    },
+    {
+      "path": "next-env.d.ts",
+      "sourceSha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b",
+      "copySha256": "1862ac4bbbc5192d4bf562161df66ea547ed3e67173100656ab606ae9797db2b",
+      "adapted": false
+    },
+    {
+      "path": "next.config.ts",
+      "sourceSha256": "9e62b6fc0490cc48788a48cdcaa4db6b8341ba5ea3d0c199ca3f71ca59a97bcd",
+      "copySha256": "9eddea9eda9e1866d4d58121d424682d64b934198746409e273411045bb1bf3e",
+      "adapted": true
+    },
+    {
+      "path": "package-lock.json",
+      "sourceSha256": "cf5771deb526bc4f90e1d757646453f78ce71e92b6485375f76881a375f36adc",
+      "copySha256": "cd2303bb00d499bc5a94390836aa89a2cb18848fd9166897372fc6f170ebb878",
+      "adapted": true
+    },
+    {
+      "path": "package.json",
+      "sourceSha256": "e608e72b25fe52df9d09e96d683fdc5f3c6a56e16bdcc6ae4dfec0783fd5cd83",
+      "copySha256": "1cef99ffa690c5b4ee537d1869e11aa04862b3408a2e50b279161f1b6968c6eb",
+      "adapted": true
+    },
+    {
+      "path": "postcss.config.mjs",
+      "sourceSha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "copySha256": "dfac7ac2d86d326a0e5adb024e7943c181393ed17a5fcb8f0315b24c7da6ddde",
+      "adapted": false
+    },
+    {
+      "path": "proxy.ts",
+      "sourceSha256": "3e920cf29c402b29ba0f79f57e17b87de34b55218df10791d8fe449f518c660f",
+      "copySha256": "85370bb23117c7f6fcdeebb2a4261baa1342eba86510b159b468e8986a84fdd7",
+      "adapted": true
+    },
+    {
+      "path": "public/fonts/NotoSans-Regular.ttf",
+      "sourceSha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+      "copySha256": "b85c38ecea8a7cfb39c24e395a4007474fa5a4fc864f6ee33309eb4948d232d5",
+      "adapted": false
+    },
+    {
+      "path": "public/licenses/NotoSans-OFL.txt",
+      "sourceSha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "copySha256": "0dab92d0544f7b233403f14b84a663bdbfa746982eda629e7f4f9ffe1b036feb",
+      "adapted": false
+    },
+    {
+      "path": "public/licenses/glisse-MIT.txt",
+      "sourceSha256": "4fcead1e6b34b82b09d371837c43d1215264e7c433386a5099d909a3bea4c463",
+      "copySha256": "4fcead1e6b34b82b09d371837c43d1215264e7c433386a5099d909a3bea4c463",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610230001_news.sql",
+      "sourceSha256": "b85d485bb6939e4a57f9ea01c4b0786170ca7f0e27348ca12f0bab47d122928f",
+      "copySha256": "b85d485bb6939e4a57f9ea01c4b0786170ca7f0e27348ca12f0bab47d122928f",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610230002_news_editorial.sql",
+      "sourceSha256": "0a9c04ae1f8adcacf0f6ce862632d23365de7c748909f4c3c1519963704ab2e8",
+      "copySha256": "0a9c04ae1f8adcacf0f6ce862632d23365de7c748909f4c3c1519963704ab2e8",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610230003_news_delete.sql",
+      "sourceSha256": "d4cf2cbdb6b28acb754bc05eb834cd09eb630845c68a4a8b56ee5049a39147d8",
+      "copySha256": "d4cf2cbdb6b28acb754bc05eb834cd09eb630845c68a4a8b56ee5049a39147d8",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610230004_events.sql",
+      "sourceSha256": "3e5da6d824d6c97d4c3a8641215192bada87c5fbe0f09064de79aa73759cd6fd",
+      "copySha256": "3e5da6d824d6c97d4c3a8641215192bada87c5fbe0f09064de79aa73759cd6fd",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610240005_event_registration.sql",
+      "sourceSha256": "6e74356a639c5f5ff14e829fc6b87212574225d38564eb53f03eccd1963e4d16",
+      "copySha256": "6e74356a639c5f5ff14e829fc6b87212574225d38564eb53f03eccd1963e4d16",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610240006_event_recurrence.sql",
+      "sourceSha256": "2cef1ca394d33f0da676ae0f678875b124ccd9a70319de462e503b44d1bae222",
+      "copySha256": "2cef1ca394d33f0da676ae0f678875b124ccd9a70319de462e503b44d1bae222",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610240007_private_appointments.sql",
+      "sourceSha256": "648e52e87d546791c8790fb105a661a972c60c138b875b1a5aefbe121ad2b130",
+      "copySha256": "648e52e87d546791c8790fb105a661a972c60c138b875b1a5aefbe121ad2b130",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610240008_sermons.sql",
+      "sourceSha256": "3d42b1d4cc183279be83e84f600828b20080fbf46fad853b476a8bc0b59046d3",
+      "copySha256": "3d42b1d4cc183279be83e84f600828b20080fbf46fad853b476a8bc0b59046d3",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610240009_sermon_filters.sql",
+      "sourceSha256": "a1cea947bea1764bdd24c8710cd136a8f1d23f7c9edcba6317f896244ddd7be2",
+      "copySha256": "a1cea947bea1764bdd24c8710cd136a8f1d23f7c9edcba6317f896244ddd7be2",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610250010_weekly_prayers.sql",
+      "sourceSha256": "161e7679c61e6f80fccf48422d97382618a7fff5b8e57a92e61d05179575dcb8",
+      "copySha256": "86f701897b116cbe2729bfc259c9f16db31c50c827267b69ac0fc0fd5e70cf3d",
+      "adapted": true
+    },
+    {
+      "path": "supabase/migrations/202610250011_prayer_participation.sql",
+      "sourceSha256": "a87134e6392389d06e10257b9f27c8d98bdd38bd826a25ed92eba3f8d4b37c8b",
+      "copySha256": "a87134e6392389d06e10257b9f27c8d98bdd38bd826a25ed92eba3f8d4b37c8b",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610250012_public_translations.sql",
+      "sourceSha256": "d5f3a6b07e675d46d70cc2a36d60d752cb2612903e4d90362a7cf95b4f3c37eb",
+      "copySha256": "7d19ee4d88b4ff4ccb489f066e7bd54c9547923a38a9f91677440b54f6a0694a",
+      "adapted": true
+    },
+    {
+      "path": "supabase/migrations/202610250013_homepage_blocks.sql",
+      "sourceSha256": "292a342a4832ca54b040fde09c6066afe253005dda0db16dc53e3026db00cfdf",
+      "copySha256": "292a342a4832ca54b040fde09c6066afe253005dda0db16dc53e3026db00cfdf",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610250014_event_content.sql",
+      "sourceSha256": "5aa5a5223c60d83f2d64de69e27bfe5b6dfd0d5e9e77964c3ca6042836d7bcd9",
+      "copySha256": "5aa5a5223c60d83f2d64de69e27bfe5b6dfd0d5e9e77964c3ca6042836d7bcd9",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610260015_support.sql",
+      "sourceSha256": "e741da122bb4a63bbf368d2342503704da348f91fed3430a40919cd0755a39b8",
+      "copySha256": "e741da122bb4a63bbf368d2342503704da348f91fed3430a40919cd0755a39b8",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610290001_editable_meeting_pages.sql",
+      "sourceSha256": "6db573b3bd559378186911c4bbd69b3548078fdb0bd6781bcaad51844ac0436a",
+      "copySha256": "6db573b3bd559378186911c4bbd69b3548078fdb0bd6781bcaad51844ac0436a",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610290002_editable_footer.sql",
+      "sourceSha256": "dc1d6467f0d4723f0925730d937041abbe9801b95ef72ee4565bfd63069ea777",
+      "copySha256": "dc1d6467f0d4723f0925730d937041abbe9801b95ef72ee4565bfd63069ea777",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610300001_standalone_prayer.sql",
+      "sourceSha256": "e4d02a52c59f25920fa529b001dcbe6ea8d4841001f9b7e5953d96a2066bf6c7",
+      "copySha256": "e4d02a52c59f25920fa529b001dcbe6ea8d4841001f9b7e5953d96a2066bf6c7",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202610300002_site_pages_and_gatherings.sql",
+      "sourceSha256": "278aa212fbba0a295926903a92809ba0343b7f5e323784d380969b4c81707085",
+      "copySha256": "278aa212fbba0a295926903a92809ba0343b7f5e323784d380969b4c81707085",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202611260001_google_site_settings.sql",
+      "sourceSha256": "8daa2990286c2c109e584826d0ca9771c971c3cf346b44555bbd9c9739836abf",
+      "copySha256": "8daa2990286c2c109e584826d0ca9771c971c3cf346b44555bbd9c9739836abf",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202611270001_news_publication_rls.sql",
+      "sourceSha256": "72343cc5b6a2a123eca098b61bbe7b424d3b179afd14d6094f3cc0fe7f52ba51",
+      "copySha256": "72343cc5b6a2a123eca098b61bbe7b424d3b179afd14d6094f3cc0fe7f52ba51",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202612140001_sermon_video.sql",
+      "sourceSha256": "c985bbd41c9e5f042255a6a8a8987ecedf35bbaf9b8ddc584e07bba3a212b2df",
+      "copySha256": "c985bbd41c9e5f042255a6a8a8987ecedf35bbaf9b8ddc584e07bba3a212b2df",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202612160001_private_news_storage.sql",
+      "sourceSha256": "56a807e4901323af6f0df39c82ec87f6c8bda9469fd1f35ecb560b08a7fe9bfa",
+      "copySha256": "56a807e4901323af6f0df39c82ec87f6c8bda9469fd1f35ecb560b08a7fe9bfa",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202612190001_weekly_prayer_images.sql",
+      "sourceSha256": "7e01e21e550dbbdd7bdd4298814fd2640274c9f7df321fbea229ff84e6c1c75a",
+      "copySha256": "7e01e21e550dbbdd7bdd4298814fd2640274c9f7df321fbea229ff84e6c1c75a",
+      "adapted": false
+    },
+    {
+      "path": "supabase/migrations/202612200001_editorial_email_auth.sql",
+      "sourceSha256": "5e2f470d2018ad8d13d15d86a4518e0124659f310a22e2f5a31c259dce8431b5",
+      "copySha256": "5e2f470d2018ad8d13d15d86a4518e0124659f310a22e2f5a31c259dce8431b5",
+      "adapted": false
+    },
+    {
+      "path": "tsconfig.json",
+      "sourceSha256": "f011db5d76fb96a32d9065c86bcbd1652002bbcfce61041b0f720e8693b578e7",
+      "copySha256": "f011db5d76fb96a32d9065c86bcbd1652002bbcfce61041b0f720e8693b578e7",
+      "adapted": false
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.LICENSE.md",
+      "sourceSha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "copySha256": "1564074e13439397221ffd522e2e504d56561994a23d371aa5e3ad43e4f5423f",
+      "adapted": false
+    },
+    {
+      "path": "vendor/shadcn-tailwind-4.13.0.css",
+      "sourceSha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "copySha256": "bc7d83425702955b4cb67cb14ede9d603f9d912376d57a2d81d661094d2a782a",
+      "adapted": false
+    }
+  ],
+  "notes": [
+    "Code provenance hashes only; no private paths, credentials, data or deployment configuration."
+  ],
+  "prototypeTransfers": [
+    {
+      "path": "app/site-pages/model.ts",
+      "prototypeSha256": "552534aba70b68b39e50c866817a32e703081f7543fc3e0a3181abe0872d231d",
+      "copySha256": "15b95843e5e71ec0584df9e71f3454840ab9c3d2837d23526bd8f2e4fbb42bc2"
+    },
+    {
+      "path": "app/site-pages/server.ts",
+      "prototypeSha256": "a971032393300dfa7fa5a96345270be2e6122dfff6947770c496e84de050a666",
+      "copySha256": "618903f2e52e166e58752897e642612b02860fd51b67b540d7fb4a4677dc2540"
+    },
+    {
+      "path": "app/site-pages/view.tsx",
+      "prototypeSha256": "7c1a5f039a3b90eeeb589a0c2f810c5bf00c051c5fe1ee249d4fdcfc76166c96",
+      "copySha256": "09c9f354b88830c94745e7232f6c69b19ae2e0ab3d5815d940a434fa3f905dea"
+    },
+    {
+      "path": "app/site-pages/page-cover.tsx",
+      "prototypeSha256": "fd6f699542a3602fc3d5b45cbc535dd10a78b047e8fdf4472189ad52e1f3635c",
+      "copySha256": "f293ccd16a112cb2c80c60b2b6fdfb8f6bef9ef2087cfde20aadb4b73cbbbcb4"
+    },
+    {
+      "path": "app/site-pages/video-player.tsx",
+      "prototypeSha256": "2fe8c41f286a9413e806b4c632d6b79bd770ce7d220f173045ff7349343afcb2",
+      "copySha256": "2fe8c41f286a9413e806b4c632d6b79bd770ce7d220f173045ff7349343afcb2"
+    },
+    {
+      "path": "app/theme/model.ts",
+      "prototypeSha256": "182420d510e46dad262c3f77c7eec3373b63b174e38f514fdadd889509e09c44",
+      "copySha256": "182420d510e46dad262c3f77c7eec3373b63b174e38f514fdadd889509e09c44"
+    },
+    {
+      "path": "app/theme/server.ts",
+      "prototypeSha256": "0342758983ed13ad970900754ad45772688d9ee55afcd470963612c7863044ce",
+      "copySha256": "f6831373f4983086fdf29abe74bca063c7862e1925132ae6437d983cc99d7ccf"
+    },
+    {
+      "path": "app/page-cover/model.ts",
+      "prototypeSha256": "0fe952c982cd0b9233dc6f02a540865a108dba22056dc01a8b118a8a29871dd4",
+      "copySha256": "0fe952c982cd0b9233dc6f02a540865a108dba22056dc01a8b118a8a29871dd4"
+    },
+    {
+      "path": "app/page-cover/server.ts",
+      "prototypeSha256": "d183368bc16ba6f4d74721681f754547747c57cf95c81e9cc6acbed44597316e",
+      "copySha256": "d183368bc16ba6f4d74721681f754547747c57cf95c81e9cc6acbed44597316e"
+    },
+    {
+      "path": "app/video.ts",
+      "prototypeSha256": "f2636a375febba8051ff8482ab22d42be8008e6fdc4b84561e29b4a6b8af8ac5",
+      "copySha256": "f2636a375febba8051ff8482ab22d42be8008e6fdc4b84561e29b4a6b8af8ac5"
+    },
+    {
+      "path": "app/api/site-pages/route.ts",
+      "prototypeSha256": "fd17bbc84747d145b743d4add01d47a6660b123202d41e7ea53c768002b9189a",
+      "copySha256": "97044191585f35a11af80235bcddb26f3aceacf0521798c0aafc5c0903d5037d"
+    },
+    {
+      "path": "app/api/theme/route.ts",
+      "prototypeSha256": "7a35d53f10337f8772728eaa457f5588799935876c17a12246b02bc0001efbbe",
+      "copySha256": "2e69005e7e15a329dba2132d750d94df32d35da5cc3c7606108c0c5e73ba593e"
+    },
+    {
+      "path": "app/redakcja/strony/page-editor.tsx",
+      "prototypeSha256": "eeb371edf0fba8e2320470e80ee9f7a6b8818b0d81215e5052d2ebcb86ee19a6",
+      "copySha256": "dc02741418d34a9718f99b76cc0ced79191ec2ac0efec8e53e50e4a91e6d046c"
+    },
+    {
+      "path": "app/redakcja/strony/cover-fields.tsx",
+      "prototypeSha256": "8a9f24a19269dcafb0cc3bd531f4039aa0453d5ec7865541cf0bf59bc7dfcafb",
+      "copySha256": "5ebb6f536102a661c08e57fd59933af6b4439c8db49c148b543e98be7fe33699"
+    },
+    {
+      "path": "app/redakcja/wyglad/theme-editor.tsx",
+      "prototypeSha256": "eaf1fb5d038dddf9a74590812121a2241cf55dc7b8bb8d0ec4092396ad52f4ce",
+      "copySha256": "f9774db7e364cc6461867db167976d9ed72430f0dd4594744c61477d2f1df6d3"
+    },
+    {
+      "path": "app/redakcja/strony/podglad/[slug]/page.tsx",
+      "prototypeSha256": "8fd0ef147716b265a624fe179d02e487581dbc44f817356f9a471d55d646e1f5",
+      "copySha256": "6730d934a8e978e737c4d9fd5b5af65e666d91a23e4b16c928fc534056bfec4f"
+    },
+    {
+      "path": "app/calendar/model.ts",
+      "prototypeSha256": "c5df79a04638cb54c76a8fbbec81dc0f0e45cf77f079a1a683e64b26db79850b",
+      "copySha256": "0680674b011f01d85217e1201cd155026d598127098c85500f5b7d706698c189"
+    },
+    {
+      "path": "app/calendar/server.ts",
+      "prototypeSha256": "e5ee0d915d53c3cd90ada5b23b7b1aa36a5ffde387b4b4fa35a5f48407497070",
+      "copySha256": "82f9d6a5a6b139ae200dd770320a52161a79e47d6318f5ca0da09af5390f6c7f"
+    },
+    {
+      "path": "app/calendar-cover/model.ts",
+      "prototypeSha256": "d42cefe937a0ac9ca56147397534d9c5e8a72028dd1c823205b332fbab1f7cfe",
+      "copySha256": "d42cefe937a0ac9ca56147397534d9c5e8a72028dd1c823205b332fbab1f7cfe"
+    },
+    {
+      "path": "app/calendar-cover/storage.ts",
+      "prototypeSha256": "755f4bf122dbc6a4b649ae1016ae39c4e808816042315643ffd2b33d2fd64f39",
+      "copySha256": "9efa9f21ae9901c6144deed75ff3e1fd9baca11a201ea8c5fc77a72be28b9a6d"
+    },
+    {
+      "path": "app/api/calendar/route.ts",
+      "prototypeSha256": "df24bc14f9e3fe88db8a385266a5d92b9ec7c59d858a489828cf2c98aae382a1",
+      "copySha256": "2df63595de99ae3c250cb6bb7aea3cc0980d10a1fdbb0dd7d9674274c40e2a2e"
+    },
+    {
+      "path": "app/api/event-rsvp/route.ts",
+      "prototypeSha256": "c44bae7b87139964dfc97498c22a5c0316fbaa8bcdd5f7b17fb0b22efa95cf44",
+      "copySha256": "97576c46267cf985f6c7422b9c1cd9f169e1cfba3983ac4093405999ae4d0f02"
+    },
+    {
+      "path": "app/redakcja/wydarzenia/calendar-editor.tsx",
+      "prototypeSha256": "d489193ff82f0676057b45334413124fe4d5e47d89b6a5bf09e3acc818ae3c84",
+      "copySha256": "54874f0c203b695f7781ebc8171856f07503ab059b6c918d5d82e631b742fc56"
+    },
+    {
+      "path": "app/wydarzenia/calendar-view.tsx",
+      "prototypeSha256": "ebd05f8966eb6bc8103961859469dc85ec011c1a711aac58a2e20af85fe544a0",
+      "copySha256": "a5ccb8a18bb63ddced57f3f0c4e707de620d0f0932d4acbd9bc1741b2ce4105b"
+    },
+    {
+      "path": "app/api/calendar-cover/route.ts",
+      "prototypeSha256": "b75d8e5a5bc0758cce371961944d5725b168538054eb19040e6e552fb1910084",
+      "copySha256": "18501f361fe16df58a4e35c9f68c30c1badf5d1be42c3ef3c846e2b367bd02bb"
+    },
+    {
+      "path": "app/api/calendar-cover/[coverId]/route.ts",
+      "prototypeSha256": "cf2fc5d58f77bf7eb60c096992ef562e8c5117bd9387f3d99af90fa1d549f6ca",
+      "copySha256": "d44e801302232cfbfc92b38eb11ea2551baf2e18d741cd1aa05098199de76972"
+    }
+  ]
+}

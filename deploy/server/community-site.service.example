@@ -1,0 +1,23 @@
+# Administrator: replace paths, user/group and port before installation.
+[Unit]
+Description=Community Website Platform
+After=network-online.target docker.service
+Wants=network-online.target
+[Service]
+Type=simple
+User=community-site
+Group=community-site
+WorkingDirectory=/absolute/path/to/platform
+ExecStartPre=/usr/bin/test ! -e /absolute/path/to/platform/.community-maintenance.json
+ExecStart=/absolute/path/to/node /absolute/path/to/platform/node_modules/next/dist/bin/next start -H 127.0.0.1 -p 43900
+Environment=NODE_ENV=production
+Environment=NEXT_TELEMETRY_DISABLED=1
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=30
+KillMode=control-group
+NoNewPrivileges=true
+PrivateTmp=true
+UMask=0077
+[Install]
+WantedBy=multi-user.target

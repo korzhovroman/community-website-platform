@@ -1,0 +1,17 @@
+node_modules/
+.next/
+.env*
+!.env.example
+*.tsbuildinfo
+.community-server.json
+releases/
+backups/
+*.log
+.community-maintenance.json
+
+# Local development instructions and private acceptance journal
+/AGENTS.md
+/deploy/LOCAL-CHECKS.md
+
+# Generated distribution artifacts
+/dist/

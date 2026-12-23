@@ -1,0 +1,19 @@
+# Changelog
+
+## 0.1.0 — Unreleased source candidate
+
+- Independent self-hosted installation with a protected first-administrator setup, email login and selectable website/administration languages and timezone.
+- Browser-based community profile, pages, reusable presets and unified site design with drafts, preview, publication and design history.
+- Multilingual galleries, published-content feeds, contacts, maps, groups, news and sermons.
+- Recurring calendar events, paginated lists, registration capacity/unlimited mode, closing/reopening and cancellation codes.
+- Private participant management, policy publication, consent evidence, retention settings, export, deletion and persistent attempt limits.
+- SMTP with STARTTLS/implicit TLS and optional email-code login gated by a confirmed delivery test.
+- Configuration/migration helpers, cold backup/restore tools, service example, source archive manifest and SHA-256 checksum.
+- Verified local production Compose recovery; metadata-capable archive-image preflight fixes BusyBox PostgreSQL backups without losing Storage xattrs/ACLs.
+- Clarified operator/runtime installation and systemd/browser steps; additive service-role grants fix fresh production Supabase legacy content access.
+- Read-only GitHub Actions checks for Node.js 22/24 and a standalone source-distribution verifier.
+- English, Ukrainian and Polish project introductions and public contribution/support documents.
+
+- Compatible dependency security updates; see the [advisory review](docs/DEPENDENCY-AUDIT.md).
+
+This is an unreleased candidate. See [local verification and limits](docs/LOCAL-ACCEPTANCE.md) and [remaining acceptance](docs/RELEASE-CHECKLIST.md) before public operation.

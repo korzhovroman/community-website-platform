@@ -1,0 +1,8 @@
+import type {InstallationLocale as Locale} from "../installation-model";
+export const privacyPublicCopy: Record<Locale, {missing: string; unavailable: string; link: string}> = {
+  PL: {missing: "Ta instalacja nie ma jeszcze opublikowanej informacji o prywatności. Administrator powinien przygotować własny dokument przed zbieraniem danych osobowych.", unavailable: "Polityka prywatności jest chwilowo niedostępna. Spróbuj ponownie później.", link: "Polityka prywatności — otwiera się w nowej karcie"},
+  UA: {missing: "У цій інсталяції ще не опубліковано повідомлення про конфіденційність. Адміністратор має підготувати власний документ до збору персональних даних.", unavailable: "Політика конфіденційності тимчасово недоступна. Спробуйте пізніше.", link: "Політика конфіденційності — відкриється в новій вкладці"},
+  EN: {missing: "This installation has not published a privacy notice yet. The administrator should prepare one before collecting personal data.", unavailable: "The privacy policy is temporarily unavailable. Please try again later.", link: "Privacy policy — opens in a new tab"},
+  DE: {missing: "Diese Installation hat noch keine Datenschutzerklärung veröffentlicht. Die Administration sollte vor der Erhebung personenbezogener Daten eine eigene Erklärung erstellen.", unavailable: "Die Datenschutzerklärung ist vorübergehend nicht verfügbar. Bitte versuche es später erneut.", link: "Datenschutzerklärung — öffnet sich in einem neuen Tab"},
+  ES: {missing: "Esta instalación aún no ha publicado un aviso de privacidad. El administrador debe preparar uno antes de recopilar datos personales.", unavailable: "La política de privacidad no está disponible temporalmente. Inténtalo más tarde.", link: "Política de privacidad — se abre en una pestaña nueva"},
+};
