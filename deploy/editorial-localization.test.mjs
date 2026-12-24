@@ -58,3 +58,19 @@ test('inherited block definitions, generated fields and visibility labels have e
   for(const label of labels)if(!invariant.has(label))for(const locale of ['UA','EN','DE','ES'])assert.ok(editorialMessages[label]||builderUiMessages[label]||administrationMessages[label]||isUiMessage(label)||editorialText(label,locale)!==label,definition.id+': '+label+' '+locale);
  }
 });
+
+test('the sign-in screen renders editorial session notices in all five languages',async()=>{
+ const React=await import('react');const{renderToStaticMarkup}=await import('react-dom/server');
+ const {translate}=loadServer(new URL('../app/i18n.ts',import.meta.url));
+ for(const locale of ['PL','UA','EN','DE','ES']){
+  const{AdminLogin}=loadServer(new URL('../app/editorial-login.tsx',import.meta.url),{
+   './locale-provider':{useLocale:()=>({t:s=>translate(s,locale)})},
+   './editorial-ui-text':{useEditorialText:()=>s=>editorialText(s,locale)},
+   './public-layout':{Brand:()=>React.createElement('span',null,'Fictional community')},
+  });
+  for(const notice of ['Wylogowano z panelu.','Sesja wygasła. Zaloguj się ponownie.']){
+   const html=renderToStaticMarkup(React.createElement(AdminLogin,{notice,onSuccess:()=>{},onCancel:()=>{}}));
+   assert.ok(html.includes(editorialText(notice,locale)),locale+': '+notice);
+  }
+ }
+});

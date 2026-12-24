@@ -19,3 +19,17 @@ test('sermons are default; URL updates preserve other URL parts and only accept 
  assert.equal(editorialUrl('https://church.test/redakcja?other=keep#top','sermons'),'/redakcja?other=keep&section=sermons#top');
  assert.throws(()=>editorialUrl('https://church.test/redakcja','invalid'));
 });
+
+test('editorial navigation lets App Router observe both pushed and replaced URLs',()=>{
+ const {editorialHistoryEntry,installEditorialHistory}=loadServer(new URL('../app/editorial-history.ts',import.meta.url));
+ const frameworkState={__NA:true,__PRIVATE_NEXTJS_INTERNALS_TREE:['old-route'],_N:true,churchEditorialPosition:4};
+ const pushed=editorialHistoryEntry(frameworkState);
+ assert.equal(pushed.churchEditorialPosition,5);
+ for(const key of ['__NA','_N','__PRIVATE_NEXTJS_INTERNALS_TREE'])assert.ok(!Object.hasOwn(pushed,key),'Do not impersonate router-owned history updates: '+key);
+ const calls=[],events=new EventTarget();
+ const target={location:new URL('https://example.invalid/redakcja?section=profile'),history:{state:frameworkState,replaceState:(state,_title,url)=>calls.push({state,url})},addEventListener:events.addEventListener.bind(events),removeEventListener:events.removeEventListener.bind(events)};
+ const stop=installEditorialHistory(target,'profile','administrator',()=>true,()=>{});stop();
+ assert.equal(calls[0].url,'/redakcja?section=profile');assert.equal(calls[0].state.churchEditorialPosition,4);
+ for(const key of ['__NA','_N','__PRIVATE_NEXTJS_INTERNALS_TREE'])assert.ok(!Object.hasOwn(calls[0].state,key),'Replacement must also update the router: '+key);
+ assert.equal(frameworkState.__NA,true,'existing router state is not mutated');
+});

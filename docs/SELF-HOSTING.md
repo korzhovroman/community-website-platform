@@ -61,10 +61,10 @@ Obtain the trusted source `.tar.gz` and its adjacent `.tar.gz.sha256` file. `REL
 In the operator terminal, change to the directory containing both downloaded files:
 
 ```sh
-sha256sum -c community-website-platform-0.1.1.tar.gz.sha256
+sha256sum -c community-website-platform-0.1.2.tar.gz.sha256
 ```
 
-Expected: `community-website-platform-0.1.1.tar.gz: OK`. Stop on a mismatch. Preserve the archive for recovery. Create a dedicated service account if it does not already exist:
+Expected: `community-website-platform-0.1.2.tar.gz: OK`. Stop on a mismatch. Preserve the archive for recovery. Create a dedicated service account if it does not already exist:
 
 ```sh
 id community-site
@@ -82,7 +82,7 @@ The next `mkdir` must create a new directory; if it already exists, stop and cho
 
 ```sh
 sudo mkdir /opt/community-site
-sudo tar --no-same-owner -xzf community-website-platform-0.1.1.tar.gz --strip-components=1 -C /opt/community-site
+sudo tar --no-same-owner -xzf community-website-platform-0.1.2.tar.gz --strip-components=1 -C /opt/community-site
 sudo chown -R community-site:community-site /opt/community-site
 sudo chmod 755 /opt/community-site
 cd /opt/community-site

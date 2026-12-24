@@ -8,7 +8,7 @@ Include the affected version, a minimal reproduction using fictional data, expec
 
 ## Version status
 
-0.1.1 is a source prerelease. There is no published long-term-support schedule or guaranteed security response time. Review release notes before upgrades and keep the backend and runtime maintained. The upstream public repository supports private vulnerability reporting through **Security → Report a vulnerability**. Maintainers of forks should enable and verify their own private reporting channel before announcing a release. See [GitHub configuration guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository).
+0.1.2 is a source prerelease. There is no published long-term-support schedule or guaranteed security response time. Review release notes before upgrades and keep the backend and runtime maintained. The upstream public repository supports private vulnerability reporting through **Security → Report a vulnerability**. Maintainers of forks should enable and verify their own private reporting channel before announcing a release. See [GitHub configuration guidance](https://docs.github.com/en/code-security/how-tos/report-and-fix-vulnerabilities/configure-vulnerability-reporting/configure-for-a-repository).
 
 ## Operator responsibilities
 

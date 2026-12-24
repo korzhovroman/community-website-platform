@@ -7,13 +7,14 @@ function position(state: unknown): number | null {
   return Number.isSafeInteger(value) ? value as number : null;
 }
 export function editorialHistoryEntry(state: unknown) {
-  return { ...(state && typeof state === "object" ? state : {}), [positionKey]: (position(state) ?? 0) + 1 };
+  // Copying router-owned markers makes Next.js skip native-history URL synchronization.
+  return { [positionKey]: (position(state) ?? 0) + 1 };
 }
 export function installEditorialHistory(target: PanelWindow, section: EditorialSection, role: EditorRole, allowLeave: () => boolean, onLeave: (next: EditorialSection | null) => void) {
   const panelPath = target.location.pathname;
   let approvedTraversal = "";
   const currentPosition = position(target.history.state) ?? 0;
-  const currentState = { ...(target.history.state ?? {}), [positionKey]: currentPosition };
+  const currentState = { [positionKey]: currentPosition };
   const currentUrl = editorialUrl(target.location.href, section);
   target.history.replaceState(currentState, "", currentUrl);
   const navigate = (event: Event) => {

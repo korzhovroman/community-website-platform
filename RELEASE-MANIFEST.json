@@ -1,6 +1,6 @@
 {
-  "name": "community-website-platform-0.1.1",
-  "version": "0.1.1",
+  "name": "community-website-platform-0.1.2",
+  "version": "0.1.2",
   "files": [
     {
       "path": ".env.example",
@@ -39,8 +39,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 2107,
-      "sha256": "ca2dae02affc076ad0f999bafadc25b8d09753af435200793a49f5f94b0d2c2c"
+      "size": 2542,
+      "sha256": "9c662282396146b30950f2849df9db3ab5d0ee4c766d037b0ec910d91b03580e"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -65,27 +65,27 @@
     {
       "path": "README.md",
       "size": 4986,
-      "sha256": "3c87d8723b2a4567d1a58847021a9701cc55ae0a032371d4a806f6d1830644b9"
+      "sha256": "55072506d6e70968dd327d33883bf221783e55d1e0dcc0d13fb6f2bdf78cabc0"
     },
     {
       "path": "README.pl.md",
       "size": 5146,
-      "sha256": "e3370cc86d0e88d82b7f0edbe9cec340f3fe1dac8a0a711f73bd99ae3988af8c"
+      "sha256": "580aeb101cee23da93e7b3b3bf0f16b1a37f5530c50d1551e3657876d56b32bf"
     },
     {
       "path": "README.uk.md",
       "size": 8615,
-      "sha256": "9daafe6f3e83ac46be9a00a162d5edc381eb43d51478d7b8e1bd3821fbb66674"
+      "sha256": "74ad27bd2b2ee0d3219b604fee1b7035155dc8cb305ea7f9b50549adcefab504"
     },
     {
       "path": "SECURITY.md",
       "size": 1818,
-      "sha256": "2f6f6b0192d56f2dd90250f40d82f4b10a8b6a299c0670f0679c958ff72854e4"
+      "sha256": "c3f97978c723eaf7b1a78042228fa34fd9271bea0747dfbfaa95a64979127362"
     },
     {
       "path": "SPECIFICATION.md",
       "size": 29147,
-      "sha256": "e896a59abd7d5dd020d8d5643a144d0b77243431c2e3ab1279f3b2a7a10e8b8b"
+      "sha256": "efb104f3597a58413edaf3f6377ed5ff23b87d8ed6756c8f480701e9f7203102"
     },
     {
       "path": "SUPPORT.md",
@@ -674,13 +674,13 @@
     },
     {
       "path": "app/editorial-history.ts",
-      "size": 2909,
-      "sha256": "27fd30f2e7fb3e07ff3edfbbe04c230cb09f2f66f6827c9fda4588b1d9dfd0d9"
+      "size": 2911,
+      "sha256": "b217fc0e0e3acb94b642df6684441aca42aeeff4e320957469ff6e5cc2ba242a"
     },
     {
       "path": "app/editorial-login.tsx",
-      "size": 4704,
-      "sha256": "b3f02d829c2aa7cff36bef59e55c495c936b781fadd6810e3da9b49627d95c29"
+      "size": 4716,
+      "sha256": "98a0444c6ff735d4a56292095aa22e8c6747c2104d90d5e5bdf8924d49834fba"
     },
     {
       "path": "app/editorial-messages.ts",
@@ -914,8 +914,8 @@
     },
     {
       "path": "app/install/setup-form.tsx",
-      "size": 5802,
-      "sha256": "6bc472983c3321d94b089560501e74f90122d7c89c5d593421f31b83bbc0732d"
+      "size": 5924,
+      "sha256": "ce4ebce362682fe10800883318d367f54698aabcc18615951fc9c8df4e2a6466"
     },
     {
       "path": "app/install/setup.css",
@@ -2179,13 +2179,13 @@
     },
     {
       "path": "deploy/editorial-localization.test.mjs",
-      "size": 5949,
-      "sha256": "573c8241830dc29c956d53ff6c23f6e9671bb2b25d9eec3848e33b2ab6c8c4af"
+      "size": 6881,
+      "sha256": "b25dcfab95ddde8c5cc8144e77e910389de4bfa82cc450a8f9db1edf04b15ad7"
     },
     {
       "path": "deploy/editorial-navigation.test.mjs",
-      "size": 1889,
-      "sha256": "7e33f24678c77a34620f2bacec22f2f2cf3e455d96fe5b3ac0f621167c7308a3"
+      "size": 3260,
+      "sha256": "ae98a7e3022a276b4763fa4467d21f0961d7dceed35531e1e2d4622e89c405db"
     },
     {
       "path": "deploy/email-change.test.mjs",
@@ -2569,8 +2569,8 @@
     },
     {
       "path": "docs/RELEASE-NOTES.md",
-      "size": 2981,
-      "sha256": "3e6b59ff98c93570837884a943a4703e27ca1a8ed2688f4ef693c30202e3a7d6"
+      "size": 3725,
+      "sha256": "a14f5c753b6d1bfa0d11d79c9d37d50c13170a757b3fee741c9f43331e35bd1f"
     },
     {
       "path": "docs/SELF-HOSTING-RU.md",
@@ -2580,7 +2580,7 @@
     {
       "path": "docs/SELF-HOSTING.md",
       "size": 17059,
-      "sha256": "22fafa3cd2c7b2d5ece3d47f6355aeef6ab1bb7523828cf9ef198d01246e455b"
+      "sha256": "38ff7e7755dddbe6894402539bbe646d219eb1601a42d0ba68b54a152dc92c61"
     },
     {
       "path": "eslint.config.mjs",
@@ -2615,12 +2615,12 @@
     {
       "path": "package-lock.json",
       "size": 386037,
-      "sha256": "2a9bac122855496f5e5c0887dc9bbe1976c837f8ae31007b3a0717888e76003f"
+      "sha256": "b5467903e556be08092bdbbb15a499ebd1ecbf509ce98acd96d990b5288a7ef0"
     },
     {
       "path": "package.json",
       "size": 2692,
-      "sha256": "9245a5c8e9e742dfc83efa250a45970de834949f8eb77970f652d46a0a9725b1"
+      "sha256": "74b880882a9db5d556ce1ded95535c81f9f737b37793071dd0149e95ffece636"
     },
     {
       "path": "postcss.config.mjs",

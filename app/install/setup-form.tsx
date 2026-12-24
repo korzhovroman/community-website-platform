@@ -5,7 +5,6 @@ import {EditorialFormBoundary} from "../editorial-validation";
 import {localeTag} from "../i18n";
 import {TimeZoneField} from "../time-zone-field";
 import {legacyTimeZone} from "../time-zone";
-import Link from "next/link";
 import { useState, useEffect, type FormEvent } from "react";
 import { defaultInstallation, installationLocales, languageNames, type InstallationLocale } from "../installation-model";
 import "./setup.css";
@@ -41,7 +40,10 @@ export function SetupForm({initialLocale="PL"}:{initialLocale?:InstallationLocal
     finally { setBusy(false); }
   }
   return <main className="setup-shell" lang={localeTag(locale)}><label>{t(done?"displayLanguage":"language")}<select disabled={busy} value={locale} onChange={event=>setSettings({...settings,adminLocale:event.target.value as InstallationLocale})}>{installationLocales.map(language=><option key={language} value={language}>{languageNames[language]}</option>)}</select></label><h1>{t("heading")}</h1><p>{t("lead")}</p>{checking&&<p role="status">{t("checking")}</p>}{checkFailed&&<><p role="alert">{t("configuration")}</p><button type="button" onClick={()=>{setChecking(true);setCheckFailed(false);setNotice(null);setCheck(value=>value+1);}}>{t("retry")}</button></>}
-    {done ? <section role="status"><h2>{t("complete")}</h2><p>{t("completeHelp")}</p><Link href="/redakcja">{t("open")}</Link></section> : <LocaleScope locale={locale}><EditorialFormBoundary className="setup-validation"><form onSubmit={submit} aria-busy={busy}>
+    {done ? <section role="status"><h2>{t("complete")}</h2><p>{t("completeHelp")}</p>
+      {/* eslint-disable-next-line @next/next/no-html-link-for-pages -- A full navigation loads the newly installed server language settings. */}
+      <a href="/redakcja">{t("open")}</a>
+    </section> : <LocaleScope locale={locale}><EditorialFormBoundary className="setup-validation"><form onSubmit={submit} aria-busy={busy}>
       <fieldset disabled={busy||checking||checkFailed}><legend>{t("installation")}</legend>
         <label>{t("token")}<input type="password" autoComplete="off" required minLength={32} value={secret} onChange={event => setSecret(event.target.value)}/></label>
         <label>{t("name")}<input required maxLength={120} value={settings.siteName} onChange={event => setSettings({ ...settings, siteName: event.target.value })}/></label>

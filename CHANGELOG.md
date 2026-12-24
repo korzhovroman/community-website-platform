@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.2 — Source prerelease
+
+- Administration opens with the saved language immediately after installation.
+- Editorial navigation stays on the current section after profile publication and refresh.
+- Sign-in session notices use the editorial translations in all five languages.
+- Added regression checks for router history and rendered session notices; dependency versions and all 53 database migrations are unchanged from 0.1.1.
+
 ## 0.1.1 — Source prerelease
 
 - Cleaned public distribution metadata and provenance records.

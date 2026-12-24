@@ -1,11 +1,11 @@
 "use client";
-import { useLocale } from "./locale-provider";
+import { useEditorialText } from "./editorial-ui-text";
 import { useEffect, useRef, useState, type FormEvent } from "react";
 import { Brand } from "./public-layout";
 type Role = "administrator" | "author";
 type LoginResult = { error?: string; accessToken?: string; refreshToken?: string; role?: Role; requiresEmailCode?: boolean; email?: string; retryAfter?: number };
 export function AdminLogin({ onSuccess, onCancel, notice }: { notice?: string; onSuccess: (token: string, role: Role) => void; onCancel: () => void }) {
-  const { t } = useLocale();
+  const t = useEditorialText();
   const [email, setEmail] = useState(""), [password, setPassword] = useState(""), [code, setCode] = useState("");
   const [recipient, setRecipient] = useState(""), [error, setError] = useState(""), [busy, setBusy] = useState(false), [wait, setWait] = useState(0);
   const codeInput = useRef<HTMLInputElement>(null), emailInput = useRef<HTMLInputElement>(null), retryAt = useRef(0);

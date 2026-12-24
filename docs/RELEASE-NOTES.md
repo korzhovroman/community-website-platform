@@ -1,12 +1,17 @@
-# 0.1.1 source prerelease
+# 0.1.2 source prerelease
 
 A self-hosted church website platform with a visual page builder, multilingual content, configurable design and private event registrations. Original project code is MIT licensed.
 
 Introductions: [English](../README.md), [Українська](../README.uk.md), [Polski](../README.pl.md). Short and extended descriptions for repository/release use: [PROJECT-DESCRIPTION.md](PROJECT-DESCRIPTION.md).
 
-## Changes since 0.1.0
+## Changes since 0.1.1
 
-Public distribution metadata has been cleaned. Private root notes remain excluded through an explicit public-documentation allowlist, and archive verification validates the approved source roots. An additional regression check covers private notes and public documentation. Application behaviour, dependency versions and the 53 database migrations are unchanged.
+- Administration opens with the saved language immediately after installation, without a manual reload.
+- Editorial navigation preserves the current section after profile publication and refresh, including Back/Forward and unsaved-change protection.
+- Sign-in session notices use the editorial translations in all five languages.
+- Added regression checks for router history and rendered session notices. Dependency versions and all 53 database migrations are unchanged.
+
+The corrected source passed 216 tests, lint, production build, TypeScript, packaging and archive verification on a dedicated Linux VM. A browser walkthrough confirmed owner creation, immediate English administration, profile publication, preserved section after reload, Back/Forward and unsaved-change protection, translated sign-out and repeated sign-in after service restart at 390 CSS pixels. A profile viewport check at 360 CSS pixels had no horizontal overflow. Only fictional accounts and a local mail receiver were used; no mail was sent. These checks do not certify physical phones or independent first-time-user installation.
 
 ## Included
 
