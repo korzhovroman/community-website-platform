@@ -18,6 +18,39 @@ Each installation has its own accounts, database, files and settings. Routine co
 
 See the [feature reference](FEATURES.md) for limits and behaviour.
 
+## Screenshots
+
+Screenshots of version 0.1.2 with fictional demo content. The colours, typography and layout shown here are one configurable example.
+
+### Website
+
+![Website home page with configurable navigation, colours and typography](docs/screenshots/01-home-desktop.png)
+
+### Site design and live preview
+
+![Site design settings for colours and fonts alongside a live page preview](docs/screenshots/03-site-design.png)
+
+### Events
+
+![Public event calendar with a monthly grid and upcoming gatherings](docs/screenshots/04-calendar-desktop.png)
+
+<details>
+<summary>Page builder, calendar administration and a published page</summary>
+
+![Page builder with rich text editing and controls to duplicate, hide and reorder blocks](docs/screenshots/02-page-builder.png)
+
+![Calendar administration with a published event and private editing controls](docs/screenshots/05-calendar-admin.png)
+
+![Published First visit page with content blocks and upcoming events](docs/screenshots/06-published-page.png)
+
+</details>
+
+### Mobile
+
+| Home page | Event registration |
+| --- | --- |
+| <img src="docs/screenshots/07-home-mobile.png" alt="Website home page on a mobile screen" width="300"> | <img src="docs/screenshots/08-registration-mobile.png" alt="Mobile event registration form with privacy consent" width="300"> |
+
 ## Install on your server
 
 Follow the [self-hosting guide](docs/SELF-HOSTING.md). Prepare a dedicated self-hosted Supabase Postgres/Auth/Storage stack, Node.js 22.13+ and npm. The guide covers backend prerequisites, private configuration, migrations, installation and service operation. Do not use a Supabase CLI development stack for production.
