@@ -46,7 +46,7 @@ Używaj fikcyjnych danych i osobnego zaplecza. Zasady współpracy, zgłaszania 
 
 ## Stan wydania i licencja
 
-Wersja 0.1.2 jest wstępnym wydaniem źródłowym. [Weryfikacja lokalna](docs/LOCAL-ACCEPTANCE.md) objęła instalację, odtworzenie kopii i szerokości ekranu telefonu. Pozostają niezależna próba instalacji przez nowego użytkownika, testy na fizycznych telefonach i sprawdzenie sieci docelowego serwera. Nie deklarujemy pełnej certyfikacji dostępności ani wydajności pod obciążeniem produkcyjnym.
+Wersja 0.1.3 jest stabilnym wydaniem kodu źródłowego.  Instalacja przez przeglądarkę, logowanie lokalnym kodem e-mail i pierwsza publikacja strony przeszły test w czystej Linux VM; zobacz [weryfikację przeglądarki](docs/BROWSER-INSTALLATION.md). Zawiera licznik ponownego wysłania kodu w pięciu językach oraz [poprawkę mobilnego formularza logowania](docs/MOBILE-SIGN-IN.md). Przetłumaczono także komunikaty po zmianie hasła we wszystkich pięciu językach panelu, również gdy nie udało się potwierdzić zmiany lub zakończenia innych sesji. [Weryfikacja lokalna](docs/LOCAL-ACCEPTANCE.md) objęła instalację, odtworzenie kopii i szerokości ekranu telefonu. Pozostają niezależna próba instalacji przez nowego użytkownika, testy na fizycznych telefonach i sprawdzenie sieci docelowego serwera. Nie deklarujemy pełnej certyfikacji dostępności ani wydajności pod obciążeniem produkcyjnym.
 
 Polecenie `npm run release:prepare -- /absolute/path/to/new-release-directory` przygotowuje lokalny pakiet z manifestem plików i sumą SHA-256. Zobacz [listę kontrolną](docs/RELEASE-CHECKLIST.md), [informacje o wydaniu](docs/RELEASE-NOTES.md) i [historię zmian](CHANGELOG.md).
 

@@ -1,5 +1,9 @@
 # Dependency advisory review
 
+## Current release
+
+Dependency resolutions are unchanged in 0.1.3 and its tested rc.3 candidate; only package/root-lockfile version metadata differs. A repeat full-tree `npm audit --package-lock-only --ignore-scripts --json` on 2026-12-26 returned zero known vulnerabilities at every severity before publication. The earlier digest below belongs to its historical lockfile. These registry advisory results do not scan Docker/OS images or prove application security.
+
 ## Scope and result — 2026-12-23 UTC
 
 The committed npm lockfile was checked against the public npm advisory service with `npm audit --package-lock-only --ignore-scripts --json`. The initial full-tree result was four affected packages: two high and two moderate, with no critical findings. Compatible updates were prepared in an isolated copy using `npm audit fix --package-lock-only --ignore-scripts`, without `--force`, and the lockfile delta was reviewed before applying it.

@@ -1,5 +1,21 @@
 # Local acceptance
 
+## Current release and evidence boundaries
+
+Version 0.1.3 promotes the tested rc.3 application code. Only release metadata/documentation changes between the qualified candidate and stable source; dependencies and all 53 migrations are unchanged.
+
+The immutable rc.3 archive (SHA-256 dc465d0706558bb7665b0999272555652ca5276e04d6a87184b834ec89c1a2e4) passed clean Ubuntu 24.04 ARM64 matrices on Node.js 22.24.0/npm 10.9.9 and Node.js 24.24.0/npm 11.21.3. Each passed all 218 tests, lint, production build, explicit TypeScript, packaging, distribution verification and a full-tree npm advisory lookup with zero known findings. Both repacked manifests matched all 598 input source files.
+
+A fresh Linux VM with its own production Compose Supabase completed the public operator installation, all 53 migrations and safe repeat, unprivileged runtime service, private buckets, setup-token retirement and restart. The [complete browser walkthrough](BROWSER-INSTALLATION.md) passed owner creation, own password change with the actual English notice, local SMTP test/confirmation before enabling code login, real resend wait/code entry and first page publication. Private preview, later-draft isolation, all five site-language routes and a fresh code sign-in plus private/public readback after restart passed. The existing 3-code/15-minute window was respected without resetting counters. Temporary accounts/data/mail/app/backend keys were subsequently removed and the VM stopped.
+
+Earlier local production-Compose evidence also covers profile/page/home/design drafts/publications, private media, policy/consent, registration/cancellation and real backup/loss/restore. The90-case five-language mobile-layout matrix and English code screens at 360/390px remain targeted checks rather than physical-device certification.
+
+[CI.md](CI.md) distinguishes local source qualification from hosted results for the actual published commit. The stable archive's manifest/checksum and documentation/private-file exclusions are checked again during release preparation. Earlier checks do not qualify an unrelated later archive automatically.
+
+Independent newcomer usability, physical devices, complete accessibility/translation review, a matched 0.1.2-to0.1.3 upgrade/recovery rehearsal, public networking, live-provider mail and intended-server operations remain follow-up acceptance items. These local checks do not certify every deployment or production-scale load.
+
+## Historical 0.1.0 evidence
+
 The 0.1.0 source candidate was checked in isolated local environments using fictional data and a local mail receiver. These checks do not establish that an arbitrary public server is ready.
 
 ## Completed checks
@@ -25,13 +41,13 @@ Source archives are checked for runtime/private-file exclusions, per-file hashes
 
 ## Clean-source CI rehearsal
 
-The GitHub Actions workflow is prepared for Ubuntu 24.04 with Node.js 22 and 24. Its YAML, event triggers, read-only permissions, pinned action commits and lack of deployment/secret usage were reviewed locally. The hosted jobs have not run.
+The GitHub Actions workflow is prepared for Ubuntu 24.04 with Node.js 22 and 24. Its YAML, event triggers, read-only permissions, pinned action commits and lack of deployment/secret usage were reviewed locally. At that stage the hosted jobs had not run; the current published-baseline status is stated above.
 
 The same command sequence passed in a new extracted source directory on macOS with Node.js 25.1.0 and npm 11.6.2: an empty dedicated npm cache fetched and installed 596 packages from the public registry; all 210 tests, lint, production build, explicit TypeScript, source packaging and distribution verification passed. No private environment or earlier build was copied. The archive verifier also rejected a deliberately corrupted checksum without extraction. This confirms a fresh registry-backed local installation, not the Ubuntu/Node 22/24 matrix. No dependency vulnerability audit was included.
 
 ## Completed local Linux matrix
 
-Following an authorised Docker Desktop restart, the full CI command sequence passed in clean, independent Ubuntu 24.04.5 LTS x86-64 jobs with Node.js 22.24.0 / npm 10.9.9 and Node.js 24.24.0 / npm 11.21.3. Each passed all 210 tests without failures or skips, lint, production build, explicit TypeScript, source packaging and archive verification, with every command returning zero within the unchanged 25-minute limit. Each job installed from the public registry into its own empty cache and used a fresh source directory on the Linux filesystem. The local ARM host emulated x86-64; GitHub-hosted jobs have not run.
+Following an authorised Docker Desktop restart, the full CI command sequence passed in clean, independent Ubuntu 24.04.5 LTS x86-64 jobs with Node.js 22.24.0 / npm 10.9.9 and Node.js 24.24.0 / npm 11.21.3. Each passed all 210 tests without failures or skips, lint, production build, explicit TypeScript, source packaging and archive verification, with every command returning zero within the unchanged 25-minute limit. Each job installed from the public registry into its own empty cache and used a fresh source directory on the Linux filesystem. The local ARM host emulated x86-64; At that stage GitHub-hosted jobs had not run; see the current status above.
 
 Both archives passed checks for 583 source files, 82 documentation links, checksum, manifest and private-file exclusions. Application files matched the tested snapshot; only acceptance documentation was then updated and repackaged. All 93 original local containers were restored, including all 38 healthy health checks. Test containers, sources, caches and temporary runtimes were removed, with the existing development build preserved. No actual accounts, real mail, publication or deployment were involved.
 

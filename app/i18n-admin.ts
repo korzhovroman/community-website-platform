@@ -65,6 +65,12 @@ export const administrationMessages: Record<string, readonly [string, string, st
     "Code bestätigen",
     "Confirmar código"
   ],
+  "Wyślij ponownie za {v0} s": [
+    "Надіслати повторно через {v0} с",
+    "Resend in {v0} s",
+    "Erneut senden in {v0} s",
+    "Reenviar en {v0} s"
+  ],
   "Wyślij nowy kod": [
     "Надіслати новий код",
     "Send a new code",
@@ -82,6 +88,24 @@ export const administrationMessages: Record<string, readonly [string, string, st
     "Unable to start the administration session.",
     "Die Verwaltungssitzung konnte nicht gestartet werden.",
     "No se pudo iniciar la sesión del panel."
+  ],
+  "Hasło zostało zmienione. Zaloguj się ponownie nowym hasłem.": [
+    "Пароль змінено. Увійдіть знову з новим паролем.",
+    "Your password has been changed. Sign in again with your new password.",
+    "Dein Passwort wurde geändert. Melde dich erneut mit deinem neuen Passwort an.",
+    "Tu contraseña se ha cambiado. Vuelve a iniciar sesión con tu nueva contraseña."
+  ],
+  "Hasło zostało zmienione. Zaloguj się nowym hasłem. Nie udało się potwierdzić zakończenia pozostałych sesji.": [
+    "Пароль змінено. Увійдіть з новим паролем. Не вдалося підтвердити завершення інших сеансів.",
+    "Your password has been changed. Sign in with your new password. We could not confirm that your other sessions have ended.",
+    "Dein Passwort wurde geändert. Melde dich mit deinem neuen Passwort an. Das Beenden deiner anderen Sitzungen konnte nicht bestätigt werden.",
+    "Tu contraseña se ha cambiado. Inicia sesión con tu nueva contraseña. No se pudo confirmar el cierre de tus otras sesiones."
+  ],
+  "Nie potwierdzono zmiany hasła. Spróbuj zalogować się nowym hasłem.": [
+    "Зміну пароля не підтверджено. Спробуйте увійти з новим паролем.",
+    "Your password change could not be confirmed. Try signing in with your new password.",
+    "Deine Passwortänderung konnte nicht bestätigt werden. Versuche, dich mit deinem neuen Passwort anzumelden.",
+    "No se pudo confirmar el cambio de contraseña. Intenta iniciar sesión con tu nueva contraseña."
   ],
   "Moje konto": [
     "Мій обліковий запис",

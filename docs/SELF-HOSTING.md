@@ -61,10 +61,10 @@ Obtain the trusted source `.tar.gz` and its adjacent `.tar.gz.sha256` file. `REL
 In the operator terminal, change to the directory containing both downloaded files:
 
 ```sh
-sha256sum -c community-website-platform-0.1.2.tar.gz.sha256
+sha256sum -c community-website-platform-0.1.3.tar.gz.sha256
 ```
 
-Expected: `community-website-platform-0.1.2.tar.gz: OK`. Stop on a mismatch. Preserve the archive for recovery. Create a dedicated service account if it does not already exist:
+Expected: `community-website-platform-0.1.3.tar.gz: OK`. Stop on a mismatch. Preserve the archive for recovery. Create a dedicated service account if it does not already exist:
 
 ```sh
 id community-site
@@ -82,7 +82,7 @@ The next `mkdir` must create a new directory; if it already exists, stop and cho
 
 ```sh
 sudo mkdir /opt/community-site
-sudo tar --no-same-owner -xzf community-website-platform-0.1.2.tar.gz --strip-components=1 -C /opt/community-site
+sudo tar --no-same-owner -xzf community-website-platform-0.1.3.tar.gz --strip-components=1 -C /opt/community-site
 sudo chown -R community-site:community-site /opt/community-site
 sudo chmod 755 /opt/community-site
 cd /opt/community-site
@@ -185,6 +185,8 @@ Expected: `installed` is `true`. Sign in again and reopen `/install`: it should 
 In the administration panel, edit Community profile, Design and Pages. Save a draft, check preview, then publish separately. Confirm public content changes only after publication and survives a service restart. Choose and publish your own privacy policy and consent before collecting registrations.
 
 Registration remains off at server level. When ready, the operator edits the existing private `.env.local` setting to `CHURCH_RSVP_ENABLED="1"` and restarts the service. This does not create an event or its form: configure and publish them in the calendar as well. Keep `RSVP_TRUST_PROXY_IP="0"` until trusted-proxy checks are complete. Existing cancellation codes remain usable when new registration is disabled.
+
+For a local receiver, select the local connection-security mode before entering its port: choosing the mode supplies port 55885. Replace it with the loopback SMTP port actually published by your receiver and verify the saved value.
 
 SMTP and optional email-code login can be connected later. Code login is off by default and requires receipt and confirmation of a test code. This does not configure Supabase Auth's recovery/email-change SMTP. Verify your provider's sender/domain authorization and delivery separately. Local-only mode accepts only fictional recipients and the local receiver.
 

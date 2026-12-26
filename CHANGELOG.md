@@ -1,5 +1,33 @@
 # Changelog
 
+## 0.1.3 — Stable source release
+
+- Localised the email-code resend countdown and password-change sign-in notices in PL, UA, EN, DE and ES.
+- Fixed narrow-screen password/code forms with long community names.
+- Verified browser owner creation, SMTP delivery confirmation before enabling the second step, actual code sign-in, drafts/preview/publication and restart persistence in a fresh Linux VM.
+- Promoted the tested rc.3 application code; updated release documentation. Dependency resolutions and all 53 database migrations are unchanged from 0.1.2.
+
+## 0.1.3-rc.3 — Local release candidate (unpublished)
+
+- Translated password-change sign-in notices in PL, UA, EN, DE and ES, including unconfirmed password-change and other-session termination outcomes.
+- Added rendered regression coverage for all three notices in five languages; retained the resend-countdown checks and mobile layout correction.
+- Updated release documentation with the completed rc.2 maintainer installation and cleanup, distinguishing it from independent newcomer acceptance.
+- Dependency resolutions, authentication policy and all 53 database migrations remain unchanged.
+
+## 0.1.3-rc.2 — Local release candidate (unpublished)
+
+- Fixed password and email-code sign-in overflow with long community names. Names wrap without truncation; fields/buttons fit narrow screens and the back button has reserved space.
+- Checked both screens in PL, UA, EN, DE and ES at 360, 375 and 390 CSS pixels, including 120-character names, visible focus and translated resend labels.
+- Preserved the five-language countdown, authentication policy and attempt limits. Two actual local password/code sign-ins passed at 360 and 390 pixels.
+- Updated installation filenames and current verification documentation. Dependency resolutions and all 53 database migrations remain unchanged.
+
+## 0.1.3-rc.1 — Local release candidate (unpublished)
+
+- Localised the email-code resend countdown in PL, UA, EN, DE and ES, retaining the existing resend limits and disabled-button behaviour.
+- Added rendered sign-in regression coverage for countdown values and sending/ready states in all five languages.
+- Refreshed release and verification documentation, preserved the existing English product screenshots, and clarified operator/runtime responsibilities in the Russian installation summary.
+- Dependency resolutions and all 53 database migrations are unchanged from 0.1.2. The package version identifies this local candidate only.
+
 ## 0.1.2 — Source prerelease
 
 - Administration opens with the saved language immediately after installation.

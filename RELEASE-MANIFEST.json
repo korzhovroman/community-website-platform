@@ -1,6 +1,6 @@
 {
-  "name": "community-website-platform-0.1.2",
-  "version": "0.1.2",
+  "name": "community-website-platform-0.1.3",
+  "version": "0.1.3",
   "files": [
     {
       "path": ".env.example",
@@ -39,8 +39,8 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 2542,
-      "sha256": "9c662282396146b30950f2849df9db3ab5d0ee4c766d037b0ec910d91b03580e"
+      "size": 5027,
+      "sha256": "6e1b50a667d1870c78910829c77c4ba1d58d362fc7fc1436fd59bc470ba0f736"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -64,18 +64,18 @@
     },
     {
       "path": "README.md",
-      "size": 4986,
-      "sha256": "55072506d6e70968dd327d33883bf221783e55d1e0dcc0d13fb6f2bdf78cabc0"
+      "size": 6891,
+      "sha256": "bca87443652b8b045f88ca1a5629f900ee9a10e5c980e870c523babfc6e1c431"
     },
     {
       "path": "README.pl.md",
-      "size": 5146,
-      "sha256": "580aeb101cee23da93e7b3b3bf0f16b1a37f5530c50d1551e3657876d56b32bf"
+      "size": 5656,
+      "sha256": "530b91733eb2f8c1139adbb4d4abf436b178b644172600cad541293c0302e3a4"
     },
     {
       "path": "README.uk.md",
-      "size": 8615,
-      "sha256": "74ad27bd2b2ee0d3219b604fee1b7035155dc8cb305ea7f9b50549adcefab504"
+      "size": 9436,
+      "sha256": "3082c0d63d57603e8a35c0299d8d2c91f21a8a512348d32d3e7d3bbc1c278680"
     },
     {
       "path": "SECURITY.md",
@@ -84,8 +84,8 @@
     },
     {
       "path": "SPECIFICATION.md",
-      "size": 29147,
-      "sha256": "efb104f3597a58413edaf3f6377ed5ff23b87d8ed6756c8f480701e9f7203102"
+      "size": 30227,
+      "sha256": "98300adaf8795af3b697f9f8221a509e4f3a12470e0c767aaead20547c02c9a8"
     },
     {
       "path": "SUPPORT.md",
@@ -679,8 +679,8 @@
     },
     {
       "path": "app/editorial-login.tsx",
-      "size": 4716,
-      "sha256": "98a0444c6ff735d4a56292095aa22e8c6747c2104d90d5e5bdf8924d49834fba"
+      "size": 4727,
+      "sha256": "9044c927bf0df6e9a47fa9336a7a879d0ad3b11ef698705a2e4415482f8fdbb3"
     },
     {
       "path": "app/editorial-messages.ts",
@@ -719,8 +719,8 @@
     },
     {
       "path": "app/editorial.css",
-      "size": 33413,
-      "sha256": "5982f3ccc95cb9c78ee983610355ea0d25b458747f5657be420dd54563347faa"
+      "size": 33757,
+      "sha256": "a66c200e5504f1c7f9d939ed8319b5b3e23882a8c9b8a8240def62fe3d0f2fdc"
     },
     {
       "path": "app/email-change-model.ts",
@@ -889,8 +889,8 @@
     },
     {
       "path": "app/i18n-admin.ts",
-      "size": 11928,
-      "sha256": "390e71168ab73ab1792cd7a3689e20599d962d43c62e3016487f4687bd0f4979"
+      "size": 13760,
+      "sha256": "18a1bd5832b8b06ea3f0cb707ce26f22489bbb75009d05a58d3d2fe263da7d3c"
     },
     {
       "path": "app/i18n-de-es.ts",
@@ -2179,8 +2179,8 @@
     },
     {
       "path": "deploy/editorial-localization.test.mjs",
-      "size": 6881,
-      "sha256": "b25dcfab95ddde8c5cc8144e77e910389de4bfa82cc450a8f9db1edf04b15ad7"
+      "size": 9682,
+      "sha256": "38481d3d88cc0673ee88d3c385ea93fa1c22aa433b1d07168a8b3adb0da28f9d"
     },
     {
       "path": "deploy/editorial-navigation.test.mjs",
@@ -2523,9 +2523,14 @@
       "sha256": "4c14c3319015eecdaea3233034bb49aabf8233993fded8b831fc433e99aadeb5"
     },
     {
+      "path": "docs/BROWSER-INSTALLATION.md",
+      "size": 2494,
+      "sha256": "271b97e9d7e0e7c1ce5345836fff4f1180e966c0e77d9cf82d98a1520cafea84"
+    },
+    {
       "path": "docs/CI.md",
-      "size": 6628,
-      "sha256": "4ff1bc89d0de2a6165ba4d4175047849e348b69bf67a2db376a1e9ed4e518a3b"
+      "size": 7565,
+      "sha256": "8f16483fcfbfac4502bedbb44b56d64dc612f9d0c9d6828670d042cde95c9089"
     },
     {
       "path": "docs/COMPOSE-RECOVERY.md",
@@ -2539,8 +2544,8 @@
     },
     {
       "path": "docs/DEPENDENCY-AUDIT.md",
-      "size": 2905,
-      "sha256": "26007273fdb12e585dda0089940386365afe504802f984cc8988a236611f7ba4"
+      "size": 3372,
+      "sha256": "a1b029e99c0b0941b0df0d9e3774e8b42da7c08fd77b5f864df4cee73b9f01bb"
     },
     {
       "path": "docs/GUIDE-WALKTHROUGH.md",
@@ -2554,8 +2559,13 @@
     },
     {
       "path": "docs/LOCAL-ACCEPTANCE.md",
-      "size": 8920,
-      "sha256": "cd8b6e2e256f2b6c4cb5b79bdc92c4d6de4d3cad08ebb2587a7cd8ab25ee94e3"
+      "size": 11506,
+      "sha256": "3bc8ba7b58b1c826903a4a60af4ac74c41bedb75ac75c2bab86d5b7092b62053"
+    },
+    {
+      "path": "docs/MOBILE-SIGN-IN.md",
+      "size": 2379,
+      "sha256": "5b4068e3ce12db2e2d4062a4ff143802065473efc9eccd954529f12da67888f0"
     },
     {
       "path": "docs/PROJECT-DESCRIPTION.md",
@@ -2569,18 +2579,58 @@
     },
     {
       "path": "docs/RELEASE-NOTES.md",
-      "size": 3725,
-      "sha256": "a14f5c753b6d1bfa0d11d79c9d37d50c13170a757b3fee741c9f43331e35bd1f"
+      "size": 2415,
+      "sha256": "8d908a859bc2dd9066d3ee8aa2b54e3952510a55afc3f6cab0573f5bf126880d"
     },
     {
       "path": "docs/SELF-HOSTING-RU.md",
-      "size": 5755,
-      "sha256": "793775e3a1f6c684e078961bc6d57c3cb12e727817e7b15c0dd8ae585ba31201"
+      "size": 7656,
+      "sha256": "bc68ba51bc4cf8ce2dd71eb429906d6c273240ae8dec1147c591e99b728586da"
     },
     {
       "path": "docs/SELF-HOSTING.md",
-      "size": 17059,
-      "sha256": "38ff7e7755dddbe6894402539bbe646d219eb1601a42d0ba68b54a152dc92c61"
+      "size": 17292,
+      "sha256": "c01e5656287d13b6e7a3678e4bf510afc44b882cf27bcbdeac71656a7f902b1b"
+    },
+    {
+      "path": "docs/screenshots/01-home-desktop.png",
+      "size": 377626,
+      "sha256": "f9e65fcf1d215512839962d9961642b52a621b203674ba027a646bb12b29b1cb"
+    },
+    {
+      "path": "docs/screenshots/02-page-builder.png",
+      "size": 137822,
+      "sha256": "6bb75d8758c0e3b4557cbbaa71ff3a2f680b4601aa48665cbc2a8f8bffb75f5b"
+    },
+    {
+      "path": "docs/screenshots/03-site-design.png",
+      "size": 350040,
+      "sha256": "1142c3fbf9eebddc61ebf0cd8774cab6d93f71712696217f9711fac4e98d982a"
+    },
+    {
+      "path": "docs/screenshots/04-calendar-desktop.png",
+      "size": 183115,
+      "sha256": "7c3b61cf58581e75fb38e8e8f33d9eef25f9ff4484fb2ad00c72520d4c0d3658"
+    },
+    {
+      "path": "docs/screenshots/05-calendar-admin.png",
+      "size": 158999,
+      "sha256": "82c624e35ea5516a33db451790dd36d8e0ba6e0d263b1ad538ad98942fc8a758"
+    },
+    {
+      "path": "docs/screenshots/06-published-page.png",
+      "size": 179734,
+      "sha256": "867e883a1851574af0fc2ec29623d46301566fbf970aa508372df71332357778"
+    },
+    {
+      "path": "docs/screenshots/07-home-mobile.png",
+      "size": 228218,
+      "sha256": "a7b1f97521e92f015b81a5e68f593bb2e386eb66e2d9d6f7df427b12040d5e55"
+    },
+    {
+      "path": "docs/screenshots/08-registration-mobile.png",
+      "size": 151838,
+      "sha256": "66dad86b54f44be8e52f0f544fe202986004a5dcac62449fa3511636d1c1e464"
     },
     {
       "path": "eslint.config.mjs",
@@ -2615,12 +2665,12 @@
     {
       "path": "package-lock.json",
       "size": 386037,
-      "sha256": "b5467903e556be08092bdbbb15a499ebd1ecbf509ce98acd96d990b5288a7ef0"
+      "sha256": "2d96a90abc62499dbf572e7e31014ad3d3d4f7beeec3a35433109bcceb48ff0a"
     },
     {
       "path": "package.json",
       "size": 2692,
-      "sha256": "74b880882a9db5d556ce1ded95535c81f9f737b37793071dd0149e95ffece636"
+      "sha256": "ca478f307b2e9bf3c77a56af6f2aa3ead438380852cd1436865125f9c69579aa"
     },
     {
       "path": "postcss.config.mjs",

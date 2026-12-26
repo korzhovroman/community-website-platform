@@ -163,14 +163,16 @@
 .content-editor form { padding:24px; }
 .translation-fieldset { margin:0 0 20px!important; }
 .translation-status { margin:12px 0 0; max-width:180px; }
-.login-screen { min-height:100vh; padding:24px; display:grid; place-items:center; background:radial-gradient(circle at 80% 10%,#dce9dc,transparent 36%),var(--cream); }
-.login-screen form { width:min(430px,100%); padding:42px; border:1px solid var(--line); border-radius:14px; background:var(--paper); box-shadow:var(--shadow); }
-.login-screen form>.brand { margin-bottom:38px; }
-.login-screen h1 { margin:0 0 10px; font-family:Georgia,serif; font-size:42px; font-weight:500; }
+.login-screen { min-height:100vh; padding:80px 24px 24px; display:grid; grid-template-columns:minmax(0,1fr); place-items:center; background:radial-gradient(circle at 80% 10%,#dce9dc,transparent 36%),var(--cream); }
+.login-screen form { min-width:0; width:min(430px,100%); padding:clamp(20px,6vw,42px); overflow-wrap:anywhere; border:1px solid var(--line); border-radius:14px; background:var(--paper); box-shadow:var(--shadow); }
+.login-screen form>.brand { min-width:0; max-width:100%; display:flex; margin-bottom:clamp(24px,6vw,38px); }
+.login-screen .brand img { flex-shrink:0; }
+.login-screen .brand-copy { min-width:0; overflow-wrap:anywhere; }
+.login-screen h1 { margin:0 0 10px; font-family:Georgia,serif; font-size:clamp(32px,8vw,42px); font-weight:500; }
 .login-screen form>p:not(.eyebrow) { margin-bottom:28px; color:var(--muted); font-size:13px; }
 .login-screen label { margin-top:16px; display:grid; gap:8px; font-size:11px; font-weight:800; }
-.login-screen input { min-height:48px; padding:12px 14px; font-size:16px; border:1px solid var(--line); border-radius:7px; background:white; }
-.login-screen form>.button { width:100%; margin-top:24px; }
+.login-screen input { min-width:0; width:100%; min-height:48px; padding:12px 14px; font-size:16px; border:1px solid var(--line); border-radius:7px; background:white; }
+.login-screen form>.button { min-width:0; width:100%; margin-top:24px; white-space:normal; }
 .login-screen output { display:block; margin-top:14px; color:#a43e2b; font-size:11px; }
 .login-back { position:absolute; top:24px; left:24px; border:0; background:transparent; cursor:pointer; color:var(--ink); font-weight:750; }
 .content-editor label,.content-editor legend { color:#526159; font-size:10px; font-weight:750; }

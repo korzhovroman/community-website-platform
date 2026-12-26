@@ -74,3 +74,51 @@ test('the sign-in screen renders editorial session notices in all five languages
   }
  }
 });
+
+test('sign-in resend countdown and availability follow all five administration languages',async()=>{
+ const React=await import('react');const{renderToStaticMarkup}=await import('react-dom/server');
+ const labels={
+  PL:seconds=>`Wyślij ponownie za ${seconds} s`,
+  UA:seconds=>`Надіслати повторно через ${seconds} с`,
+  EN:seconds=>`Resend in ${seconds} s`,
+  DE:seconds=>`Erneut senden in ${seconds} s`,
+  ES:seconds=>`Reenviar en ${seconds} s`,
+ };
+ for(const [locale,label]of Object.entries(labels)){
+  let state,index;const{AdminLogin}=loadServer(new URL('../app/editorial-login.tsx',import.meta.url),{
+   react:{...React,useState:()=>[state[index++],()=>{}]},
+   './editorial-ui-text':{useEditorialText:()=>(s,v)=>editorialText(s,locale,v)},
+   './public-layout':{Brand:()=>React.createElement('span',null,'Fictional community')},
+  });
+  for(const seconds of [60,21,1,0])for(const busy of [false,true]){
+   state=['','','','owner@example.invalid','',busy,seconds];index=0;
+   const html=renderToStaticMarkup(React.createElement(AdminLogin,{onSuccess:()=>{},onCancel:()=>{}}));
+   const expected=seconds?label(seconds):editorialText('Wyślij nowy kod',locale);
+   const button=[...html.matchAll(/<button\b([^>]*)>(.*?)<\/button>/gs)].find(([, ,text])=>text===expected);
+   assert.ok(button,`${locale}: ${seconds}s, busy=${busy}: ${html}`);
+   assert.equal(/\bdisabled(?:=|\s|$)/.test(button[1]),busy||seconds>0,`${locale}: resend availability`);
+  }
+ }
+});
+
+test('password-change sign-in notices are localized in all five languages',async()=>{
+ const React=await import('react');const{renderToStaticMarkup}=await import('react-dom/server');
+ const notices=[
+  'Hasło zostało zmienione. Zaloguj się ponownie nowym hasłem.',
+  'Hasło zostało zmienione. Zaloguj się nowym hasłem. Nie udało się potwierdzić zakończenia pozostałych sesji.',
+  'Nie potwierdzono zmiany hasła. Spróbuj zalogować się nowym hasłem.',
+ ];
+ for(const locale of ['PL','UA','EN','DE','ES']){
+  const{AdminLogin}=loadServer(new URL('../app/editorial-login.tsx',import.meta.url),{
+   './editorial-ui-text':{useEditorialText:()=>s=>editorialText(s,locale)},
+   './public-layout':{Brand:()=>React.createElement('span',null,'Fictional community')},
+  });
+  for(const notice of notices){
+   const expected=editorialText(notice,locale);
+   if(locale!=='PL')assert.notEqual(expected,notice,locale+': untranslated password-change notice');
+   const html=renderToStaticMarkup(React.createElement(AdminLogin,{notice,onSuccess:()=>{},onCancel:()=>{}}));
+   assert.ok(html.includes('class="account-login-notice" role="status">'+expected+'</p>'),locale+': '+notice);
+  }
+ }
+ assert.equal(editorialText(notices[0],'EN'),'Your password has been changed. Sign in again with your new password.');
+});

@@ -79,7 +79,9 @@ Use fictional data and a dedicated backend. See [CI and local checks](docs/CI.md
 
 ## Release status
 
-Version 0.1.2 is a source prerelease. Local installation, backup restoration and mobile-width checks are recorded in [local acceptance](docs/LOCAL-ACCEPTANCE.md). An independent first-time-user walkthrough, physical-phone checks and target-server network acceptance remain open. No universal accessibility certification or production-scale performance claim is made.
+Version 0.1.3 is a stable source release.  Browser installation, local email-code sign-in and the first page publication passed in a fresh Linux VM; see [browser verification](docs/BROWSER-INSTALLATION.md). It includes the five-language resend countdown and the [mobile sign-in layout correction](docs/MOBILE-SIGN-IN.md). It also translates the password-change sign-in notices in all five administration languages, including uncertain password-change/session-revocation outcomes. Local installation, backup restoration and mobile-width checks are recorded in [local acceptance](docs/LOCAL-ACCEPTANCE.md). An independent first-time-user walkthrough, physical-phone checks and target-server network acceptance remain open. No universal accessibility certification or production-scale performance claim is made.
+
+Keep the validation report alongside the archive, identified by its exact SHA-256. A successful check of an older release does not qualify this candidate.
 
 Prepare an archive locally with `npm run release:prepare -- /absolute/path/to/new-release-directory`. It includes a per-file manifest and a separate SHA-256 checksum. See the [release checklist](docs/RELEASE-CHECKLIST.md), [release notes](docs/RELEASE-NOTES.md) and [changelog](CHANGELOG.md). Checksum verification detects corruption; download only from a maintainer you trust.
 

@@ -1,36 +1,23 @@
-# 0.1.2 source prerelease
+# 0.1.3 — stable source release
 
-A self-hosted church website platform with a visual page builder, multilingual content, configurable design and private event registrations. Original project code is MIT licensed.
+A self-hosted platform for building and managing church websites. Original project code is MIT licensed; third-party licenses are preserved. No deployment is performed by this release.
 
-Introductions: [English](../README.md), [Українська](../README.uk.md), [Polski](../README.pl.md). Short and extended descriptions for repository/release use: [PROJECT-DESCRIPTION.md](PROJECT-DESCRIPTION.md).
+## Changes since 0.1.2
 
-## Changes since 0.1.1
+- Email-code resend countdown and password-change sign-in notices follow PL, UA, EN, DE and ES.
+- Password/code forms fit narrow screens with long community names, including unbroken names.
+- Current installation and verification documentation includes the complete browser owner/code/publication walkthrough.
 
-- Administration opens with the saved language immediately after installation, without a manual reload.
-- Editorial navigation preserves the current section after profile publication and refresh, including Back/Forward and unsaved-change protection.
-- Sign-in session notices use the editorial translations in all five languages.
-- Added regression checks for router history and rendered session notices. Dependency versions and all 53 database migrations are unchanged.
+This promotes the tested rc.3 application code. Dependency resolutions, authentication policy, attempt limits and all 53 database migrations are unchanged from 0.1.2. Existing screenshots remain labelled as 0.1.2 examples.
 
-The corrected source passed 216 tests, lint, production build, TypeScript, packaging and archive verification on a dedicated Linux VM. A browser walkthrough confirmed owner creation, immediate English administration, profile publication, preserved section after reload, Back/Forward and unsaved-change protection, translated sign-out and repeated sign-in after service restart at 390 CSS pixels. A profile viewport check at 360 CSS pixels had no horizontal overflow. Only fictional accounts and a local mail receiver were used; no mail was sent. These checks do not certify physical phones or independent first-time-user installation.
+## Verification
 
-## Included
+The exact rc.3 candidate passed a clean Linux Node.js 22/24 matrix with 218 tests in each job, lint, build, explicit TypeScript, packaging, archive verification and zero known npm vulnerabilities. Complete browser installation with local production Compose Supabase passed administrator creation, SMTP confirmation before optional code login, real resend/code entry, draft/preview/publication and restart persistence. See [browser verification](BROWSER-INSTALLATION.md) and [local acceptance](LOCAL-ACCEPTANCE.md).
 
-- Protected first-owner installation and five independently selectable website/administration languages.
-- Community profile, pages, galleries, feeds, presets and site design with drafts, preview and publication.
-- Calendar registration, cancellation codes, consent evidence and administrator-only participant tools.
-- SMTP configuration with a confirmed-test requirement before optional email-code login can be enabled.
-- Server configuration, migration, backup/restore and clean source packaging tools.
+Stable source changes are version metadata and documentation only. Its source archive is verified again for manifest/checksum, documentation links, portable metadata and private-file exclusions. [GitHub Actions](https://github.com/korzhovroman/community-website-platform/actions) checks the published commit on Node.js 22 and 24. These are source/test results, not a certification of an arbitrary server.
 
-The package contains source code, locked dependencies, documentation, licenses and `RELEASE-MANIFEST.json`. The adjacent `.tar.gz.sha256` verifies archive integrity. It contains no installed dependencies, build output, accounts, databases, private files or shared credentials.
+## Installation and updates
 
-## Installation and compatibility
+Use the attached source archive and adjacent SHA-256 file, then follow [SELF-HOSTING.md](SELF-HOSTING.md) with a new dedicated backend and unprivileged application account. There is no shared/default administrator password. Keep a complete matched [backup](BACKUP-RESTORE.md) before updating an existing installation; database rollback requires recovery.
 
-Use [SELF-HOSTING.md](SELF-HOSTING.md) with a new dedicated backend. This prerelease is not an automatic migration path for an unrelated existing database. Install/build on the target architecture. Keep a complete matched backup before subsequent updates; database rollback requires recovery, not just replacing code.
-
-## Verification and remaining work
-
-See [local acceptance](LOCAL-ACCEPTANCE.md), the [dependency advisory review](DEPENDENCY-AUDIT.md) and the [production Compose rehearsal](COMPOSE-REHEARSAL.md). The [independent Linux VM installation and systemd boot](LINUX-VM-ACCEPTANCE.md) and [local production Compose cold recovery](COMPOSE-RECOVERY.md) passed. Independent first-time-user installation, physical devices, target-host operations/cold recovery, public networking, live mail and production-scale load still need acceptance. This prerelease does not claim that those checks have passed.
-
-## Publication checklist
-
-The source repository is [community-website-platform](https://github.com/korzhovroman/community-website-platform). A release provides the prepared source archive and its adjacent SHA-256 file. Private vulnerability reporting is enabled on the upstream repository. Publication does not deploy a site. See the [release checklist](RELEASE-CHECKLIST.md) for remaining installation/operator acceptance.
+Independent newcomer usability, physical devices/full accessibility review, a matched 0.1.2-to0.1.3 upgrade drill, real-provider mail and target-server networking/operations remain documented follow-up checks. See the [release checklist](RELEASE-CHECKLIST.md). Local mail checks used fictional recipients only.
